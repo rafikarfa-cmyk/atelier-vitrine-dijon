@@ -39,7 +39,7 @@ nav a:hover{opacity:1;text-decoration:underline}
 <header>
   <div class="wrap">
     <a class="logo" href="#top"><b>A</b>Atelier Vitrine Dijon</a>
-    <nav><a href="#offres">Offres</a><a href="#methode">Méthode</a><a href="#exemple">Exemple</a><a href="#faq">Questions</a></nav>
+    <nav><a href="#offres">Offres</a><a href="#methode">Méthode</a><a href="#exemple">Exemple</a><a href="#faq">Questions</a><a href="#reserver">Réserver</a></nav>
     <a class="btn" href="#contact">Devis gratuit</a>
   </div>
 </header>
@@ -63,7 +63,7 @@ nav a:hover{opacity:1;text-decoration:underline}
       <p>Artisans, commerçants, indépendants : je crée votre site vitrine clé en main. Il vous appartient. Et si vous ne voulez rien gérer, je l'entretiens pour vous chaque mois.</p>
       <div class="cta"><a class="btn" href="#contact">Demander un devis gratuit</a><a class="btn line" href="#exemple">Voir un exemple</a></div>
       <div class="facts">
-        <div><strong>490 €</strong>site dès, HT · offre de lancement</div>
+        <div><strong>490 €</strong>site dès · offre de lancement</div>
         <div><strong>7 jours</strong>pour être en ligne</div>
         <div><strong>100 %</strong>propriétaire de votre site</div>
       </div>
@@ -141,7 +141,7 @@ nav a:hover{opacity:1;text-decoration:underline}
       <div>
         <h3 style="font-size:26px">Entretien mensuel, si vous le souhaitez</h3>
         <p class="lead" style="font-size:17px">Je m'occupe de tout : sécurité, sauvegardes, renouvellement du domaine et vos modifications (prix, horaires, photos, promotions). Un message ou un SMS suffit. Sans engagement, résiliable avec un mois de préavis.</p>
-        <p class="note">Sans entretien : renouvellement domaine + hébergement 120 € HT par an, ou transfert gratuit chez l'hébergeur de votre choix. Modifications à la demande : 45 € HT de l'heure.</p>
+        <p class="note">Sans entretien : renouvellement domaine + hébergement 120 € par an, ou transfert gratuit chez l'hébergeur de votre choix. Modifications à la demande : 45 € de l'heure.</p>
       </div>
       <div class="scroll"><table id="care"></table></div>
     </div>
@@ -208,6 +208,45 @@ details p{color:var(--muted);margin:10px 0 0}
 </section>
 
 <style>
+#reserver{background:var(--bg)}
+.pays{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.pay{border:1.5px solid var(--line);border-radius:18px;padding:24px;display:grid;gap:12px;align-content:start}
+.pay h3{font-size:22px;margin:0 0 4px}
+.pay .btn{justify-content:center;text-align:center}
+.libre{margin-top:22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;background:var(--soft);border-radius:14px;padding:18px 22px}
+.libre p{margin:0;color:var(--muted)}
+@media(max-width:860px){.pays{grid-template-columns:1fr}}
+</style>
+<section id="reserver">
+  <div class="wrap">
+    <h2>Réservez votre site dès maintenant</h2>
+    <p class="lead">Un acompte de 50 % bloque votre créneau de réalisation. Le solde se règle à la mise en ligne. Vous pouvez aussi tout régler en une fois. Paiement sécurisé par carte, Apple Pay ou Google Pay.</p>
+    <div class="pays">
+      <div class="pay">
+        <h3>Page unique</h3>
+        <a class="btn" href="https://buy.stripe.com/00w6oH7RVecp6SqdRq6g801" target="_blank" rel="noopener">Réserver – acompte 245 €</a>
+        <a class="btn line" href="https://buy.stripe.com/eVq00j1txecp7Wu7t26g803" target="_blank" rel="noopener">Tout payer – 490 €</a>
+      </div>
+      <div class="pay">
+        <h3>Site vitrine</h3>
+        <a class="btn" href="https://buy.stripe.com/eVqdR91tx0lzgt0fZy6g800" target="_blank" rel="noopener">Réserver – acompte 445 €</a>
+        <a class="btn line" href="https://buy.stripe.com/cNi9AT5JNc4h90ydRq6g804" target="_blank" rel="noopener">Tout payer – 890 €</a>
+      </div>
+      <div class="pay">
+        <h3>Site complet</h3>
+        <a class="btn" href="https://buy.stripe.com/cNi6oHb471pD7WubJi6g802" target="_blank" rel="noopener">Réserver – acompte 695 €</a>
+        <a class="btn line" href="https://buy.stripe.com/3cI5kD8VZgkxb8GfZy6g805" target="_blank" rel="noopener">Tout payer – 1 390 €</a>
+      </div>
+    </div>
+    <div class="libre">
+      <p><strong>Vous avez reçu un devis sur mesure ?</strong> Réglez le montant indiqué (acompte, solde ou option).</p>
+      <a class="btn line" href="https://buy.stripe.com/fZu8wP8VZc4ha4CaFe6g806" target="_blank" rel="noopener">Régler mon devis</a>
+    </div>
+    <p class="note">Tarifs de lancement. TVA non applicable, art. 293 B du CGI. Paiement traité par Stripe, nous ne voyons jamais vos données de carte.</p>
+  </div>
+</section>
+
+<style>
 #contact{background:var(--soft)}
 .ct{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px}
 .ct ul{list-style:none;padding:0;margin:20px 0 0}
@@ -263,7 +302,7 @@ footer strong{color:#fff}
 <footer>
   <div class="wrap">
     <div><strong>Atelier Vitrine Dijon</strong> · SIRET 843 712 514 00028 · Dijon (21)</div>
-    <div>Mentions légales · Politique de confidentialité · Prix HT</div>
+    <div>Mentions légales · Politique de confidentialité · TVA non applicable, art. 293 B du CGI</div>
   </div>
 </footer>
 
@@ -281,9 +320,9 @@ const plans=[
   ['Site vitrine','890','1 290','Le plus choisi',['Jusqu\'à 5 pages','Nom de domaine + hébergement 1 an','3 adresses e-mail pro','Galerie de réalisations','Fiche Google optimisée','En ligne en 10 jours'],true],
   ['Site complet','1 390','1 990','Pour aller plus loin',['Jusqu\'à 10 pages','Nom de domaine + hébergement 1 an','5 adresses e-mail pro','Prise de rendez-vous en ligne','QR code « Laissez un avis »','En ligne en 15 jours'],false]
 ];
-document.getElementById('plans').innerHTML=plans.map(([n,p,o,t,l,top])=>`<div class="plan${top?' top':''}"><span class="tag">${t}</span><h3>${n}</h3><div class="old">Prix normal <s>${o} € HT</s></div><div class="price">${p} € <small>HT, une fois</small></div><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn${top?'':' line'}" href="#contact">Choisir</a></div>`).join('');
+document.getElementById('plans').innerHTML=plans.map(([n,p,o,t,l,top])=>`<div class="plan${top?' top':''}"><span class="tag">${t}</span><h3>${n}</h3><div class="old">Prix normal <s>${o} €</s></div><div class="price">${p} € <small>une fois</small></div><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn${top?'':' line'}" href="#contact">Choisir</a></div>`).join('');
 
-const care=[['Formule','Prix HT','Modifications'],['Essentiel','29 € / mois','1 par mois (30 min)'],['Pro','49 € / mois','2 par mois + suivi Google'],['Premium','79 € / mois','Jusqu\'à 2 h + rapport mensuel']];
+const care=[['Formule','Prix','Modifications'],['Essentiel','29 € / mois','1 par mois (30 min)'],['Pro','49 € / mois','2 par mois + suivi Google'],['Premium','79 € / mois','Jusqu\'à 2 h + rapport mensuel']];
 document.getElementById('care').innerHTML='<thead><tr>'+care[0].map(h=>`<th>${h}</th>`).join('')+'</tr></thead><tbody>'+care.slice(1).map(r=>'<tr>'+r.map((c,i)=>i?`<td>${c}</td>`:`<td><strong>${c}</strong></td>`).join('')+'</tr>').join('')+'</tbody>';
 
 const steps=[
@@ -297,8 +336,8 @@ document.getElementById('steps').innerHTML=steps.map(([t,d])=>`<div class="step"
 const faq=[
   ['Est-ce que je dois prendre un abonnement ?','Non. Vous payez votre site une fois. L\'entretien mensuel est une option, sans engagement, que vous pouvez arrêter avec un mois de préavis.'],
   ['À qui appartient le site ?','À vous, dès le paiement complet. Le nom de domaine est enregistré à votre nom et je vous remets les accès sur simple demande.'],
-  ['Que se passe-t-il après la première année ?','Avec l\'entretien, tout est inclus. Sans entretien, le renouvellement du domaine et de l\'hébergement coûte 120 € HT par an, ou je transfère gratuitement votre site chez l\'hébergeur de votre choix.'],
-  ['Je n\'ai pas de photos ni de textes, est-ce un problème ?','Non. Je rédige les textes avec vous à partir d\'un court échange, et une séance photo sur place est possible en option (200 € HT).'],
+  ['Que se passe-t-il après la première année ?','Avec l\'entretien, tout est inclus. Sans entretien, le renouvellement du domaine et de l\'hébergement coûte 120 € par an, ou je transfère gratuitement votre site chez l\'hébergeur de votre choix.'],
+  ['Je n\'ai pas de photos ni de textes, est-ce un problème ?','Non. Je rédige les textes avec vous à partir d\'un court échange, et une séance photo sur place est possible en option (200 €).'],
   ['Puis-je payer en plusieurs fois ?','Oui : 50 % à la commande et 50 % à la mise en ligne, ou en 3 fois sans frais.']
 ];
 document.getElementById('faqs').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
