@@ -39,7 +39,7 @@ nav a:hover{opacity:1;text-decoration:underline}
 <header>
   <div class="wrap">
     <a class="logo" href="#top"><b>A</b>Atelier Vitrine Dijon</a>
-    <nav><a href="#offres">Offres</a><a href="#methode">Méthode</a><a href="#exemple">Exemple</a><a href="#faq">Questions</a><a href="#reserver">Réserver</a></nav>
+    <nav><a href="#offres">Offres</a><a href="#methode">Méthode</a><a href="#exemple">Exemple</a><a href="#faq">Questions</a><a href="#reserver">Payer un devis</a><a href="#contact" data-mode="contact">Contact</a></nav>
     <a class="btn" href="#contact">Devis gratuit</a>
   </div>
 </header>
@@ -63,7 +63,7 @@ nav a:hover{opacity:1;text-decoration:underline}
       <p>Artisans, commerçants, indépendants : je crée votre site vitrine clé en main. Il vous appartient. Et si vous ne voulez rien gérer, je l'entretiens pour vous chaque mois.</p>
       <div class="cta"><a class="btn" href="#contact">Demander un devis gratuit</a><a class="btn line" href="#exemple">Voir un exemple</a></div>
       <div class="facts">
-        <div><strong>490 €</strong>site dès · offre de lancement</div>
+        <div><strong>24 h</strong>pour recevoir votre devis gratuit</div>
         <div><strong>7 jours</strong>pour être en ligne</div>
         <div><strong>100 %</strong>propriétaire de votre site</div>
       </div>
@@ -133,15 +133,15 @@ nav a:hover{opacity:1;text-decoration:underline}
 </style>
 <section id="offres">
   <div class="wrap">
-    <h2>Des offres claires, sans surprise</h2>
-    <p class="lead">Vous payez votre site une fois. Le nom de domaine et l'hébergement sont inclus la première année.</p>
-    <span class="promo">Offre de lancement : prix réduits pour nos 500 premiers clients</span>
+    <h2>Trois formules, adaptées à votre activité</h2>
+    <p class="lead">Vous payez votre site une fois, sans abonnement imposé. Le nom de domaine et l'hébergement sont inclus la première année. Chaque projet est différent : le prix est fixé sur devis, gratuit et sans engagement.</p>
+    <span class="promo">Offre de lancement réservée à nos 500 premiers clients : demandez votre devis</span>
     <div class="plans" id="plans"></div>
     <div class="care">
       <div>
         <h3 style="font-size:26px">Entretien mensuel, si vous le souhaitez</h3>
         <p class="lead" style="font-size:17px">Je m'occupe de tout : sécurité, sauvegardes, renouvellement du domaine et vos modifications (prix, horaires, photos, promotions). Un message ou un SMS suffit. Sans engagement, résiliable avec un mois de préavis.</p>
-        <p class="note">Sans entretien : renouvellement domaine + hébergement 120 € par an, ou transfert gratuit chez l'hébergeur de votre choix. Modifications à la demande : 45 € de l'heure.</p>
+        <p class="note">Sans entretien, vous pouvez aussi faire appel à nous ponctuellement, ou transférer gratuitement votre site chez l'hébergeur de votre choix.</p>
       </div>
       <div class="scroll"><table id="care"></table></div>
     </div>
@@ -209,40 +209,19 @@ details p{color:var(--muted);margin:10px 0 0}
 
 <style>
 #reserver{background:var(--bg)}
-.pays{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
-.pay{border:1.5px solid var(--line);border-radius:18px;padding:24px;display:grid;gap:12px;align-content:start}
-.pay h3{font-size:22px;margin:0 0 4px}
-.pay .btn{justify-content:center;text-align:center}
-.libre{margin-top:22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;background:var(--soft);border-radius:14px;padding:18px 22px}
-.libre p{margin:0;color:var(--muted)}
-@media(max-width:860px){.pays{grid-template-columns:1fr}}
+.libre{margin-top:26px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;background:var(--soft);border-radius:18px;padding:26px 28px}
+.libre p{margin:0;color:var(--muted);max-width:60ch}
+.libre strong{color:var(--ink);display:block;font-size:19px;margin-bottom:4px}
 </style>
 <section id="reserver">
   <div class="wrap">
-    <h2>Réservez votre site dès maintenant</h2>
-    <p class="lead">Un acompte de 50 % bloque votre créneau de réalisation. Le solde se règle à la mise en ligne. Vous pouvez aussi tout régler en une fois. Paiement sécurisé par carte, Apple Pay ou Google Pay.</p>
-    <div class="pays">
-      <div class="pay">
-        <h3>Page unique</h3>
-        <a class="btn" href="https://buy.stripe.com/00w6oH7RVecp6SqdRq6g801" target="_blank" rel="noopener">Réserver – acompte 245 €</a>
-        <a class="btn line" href="https://buy.stripe.com/eVq00j1txecp7Wu7t26g803" target="_blank" rel="noopener">Tout payer – 490 €</a>
-      </div>
-      <div class="pay">
-        <h3>Site vitrine</h3>
-        <a class="btn" href="https://buy.stripe.com/eVqdR91tx0lzgt0fZy6g800" target="_blank" rel="noopener">Réserver – acompte 445 €</a>
-        <a class="btn line" href="https://buy.stripe.com/cNi9AT5JNc4h90ydRq6g804" target="_blank" rel="noopener">Tout payer – 890 €</a>
-      </div>
-      <div class="pay">
-        <h3>Site complet</h3>
-        <a class="btn" href="https://buy.stripe.com/cNi6oHb471pD7WubJi6g802" target="_blank" rel="noopener">Réserver – acompte 695 €</a>
-        <a class="btn line" href="https://buy.stripe.com/3cI5kD8VZgkxb8GfZy6g805" target="_blank" rel="noopener">Tout payer – 1 390 €</a>
-      </div>
-    </div>
+    <h2>Vous avez reçu votre devis ?</h2>
+    <p class="lead">Réglez en ligne l'acompte de 50 % pour bloquer votre créneau de réalisation, ou la totalité si vous préférez. Le solde se règle à la mise en ligne.</p>
     <div class="libre">
-      <p><strong>Vous avez reçu un devis sur mesure ?</strong> Réglez le montant indiqué (acompte, solde ou option).</p>
-      <a class="btn line" href="https://buy.stripe.com/fZu8wP8VZc4ha4CaFe6g806" target="_blank" rel="noopener">Régler mon devis</a>
+      <p><strong>Paiement de votre devis</strong>Saisissez le montant et le numéro indiqués sur votre devis ou votre facture. Paiement sécurisé par carte, Apple Pay ou Google Pay.</p>
+      <a class="btn" href="https://buy.stripe.com/fZu8wP8VZc4ha4CaFe6g806" target="_blank" rel="noopener">Régler mon devis</a>
     </div>
-    <p class="note">Tarifs de lancement. TVA non applicable, art. 293 B du CGI. Paiement traité par Stripe, nous ne voyons jamais vos données de carte.</p>
+    <p class="note">TVA non applicable, art. 293 B du CGI. Paiement traité par Stripe, nous ne voyons jamais vos données de carte.</p>
   </div>
 </section>
 
@@ -258,13 +237,17 @@ input,textarea,select{font:inherit;font-size:16px;padding:12px 14px;border:1.5px
 .r2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 #ok{display:none;background:#fff4d1;color:#4a3200;border-radius:10px;padding:12px 14px}
 .ph{font-size:13px;color:var(--muted);margin-top:10px}
+.mode{display:flex;flex-wrap:wrap;gap:10px}
+.pill{display:flex;align-items:center;gap:8px;grid-template-columns:none;border:1.5px solid var(--line);border-radius:99px;padding:10px 16px;cursor:pointer;min-height:44px}
+.pill:has(input:checked){border-color:var(--wine);background:var(--soft)}
+.pill input{accent-color:var(--wine);margin:0;padding:0}
 @media(max-width:860px){.ct,.r2{grid-template-columns:1fr}}
 </style>
 <section id="contact">
   <div class="wrap ct">
     <div>
       <h2>Parlons de votre site</h2>
-      <p class="lead">Devis gratuit en 24 h. Je me déplace à Dijon et dans toute la métropole pour vous rencontrer.</p>
+      <p class="lead">Une question, un projet, ou simplement envie d'en savoir plus ? Écrivez-nous, sans engagement. Devis gratuit en 24 h, et nous nous déplaçons à Dijon et dans toute la métropole.</p>
       <ul>
         <li><strong>Société</strong>Atelier Vitrine Dijon</li>
         <li><strong>E-mail</strong>atelier.vitrine.dijon@agentmail.to</li>
@@ -272,7 +255,11 @@ input,textarea,select{font:inherit;font-size:16px;padding:12px 14px;border:1.5px
       </ul>
     </div>
     <form id="f" novalidate>
-      <h3 style="font-size:24px;margin:0">Demande de devis</h3>
+      <div class="mode" role="radiogroup" aria-label="Type de demande">
+        <label class="pill"><input type="radio" name="mode" value="devis" checked> Demander un devis</label>
+        <label class="pill"><input type="radio" name="mode" value="contact"> Simple prise de contact</label>
+      </div>
+      <h3 id="f-title" style="font-size:24px;margin:0">Demande de devis</h3>
       <div class="r2">
         <label>Prénom<input id="c-pre" autocomplete="given-name" required></label>
         <label>Nom<input id="c-nom" autocomplete="family-name" required></label>
@@ -281,7 +268,7 @@ input,textarea,select{font:inherit;font-size:16px;padding:12px 14px;border:1.5px
         <label>Téléphone<input id="c-tel" type="tel" autocomplete="tel" required></label>
         <label>Entreprise<input id="c-ent" autocomplete="organization"></label>
       </div>
-      <div class="r2">
+      <div class="r2" id="row-devis">
         <label>Métier<input id="c-met" placeholder="Plombier, coiffeur…"></label>
         <label>Ce qui vous intéresse
           <select id="c-off"><option>Page unique</option><option selected>Site vitrine</option><option>Site complet</option><option>Je ne sais pas encore</option></select>
@@ -320,9 +307,9 @@ const plans=[
   ['Site vitrine','890','1 290','Le plus choisi',['Jusqu\'à 5 pages','Nom de domaine + hébergement 1 an','3 adresses e-mail pro','Galerie de réalisations','Fiche Google optimisée','En ligne en 10 jours'],true],
   ['Site complet','1 390','1 990','Pour aller plus loin',['Jusqu\'à 10 pages','Nom de domaine + hébergement 1 an','5 adresses e-mail pro','Prise de rendez-vous en ligne','QR code « Laissez un avis »','En ligne en 15 jours'],false]
 ];
-document.getElementById('plans').innerHTML=plans.map(([n,p,o,t,l,top])=>`<div class="plan${top?' top':''}"><span class="tag">${t}</span><h3>${n}</h3><div class="old">Prix normal <s>${o} €</s></div><div class="price">${p} € <small>une fois</small></div><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn${top?'':' line'}" href="#contact">Choisir</a></div>`).join('');
+document.getElementById('plans').innerHTML=plans.map(([n,p,o,t,l,top])=>`<div class="plan${top?' top':''}"><span class="tag">${t}</span><h3>${n}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn${top?'':' line'}" href="#contact">Demander un devis</a></div>`).join('');
 
-const care=[['Formule','Prix','Modifications'],['Essentiel','29 € / mois','1 par mois (30 min)'],['Pro','49 € / mois','2 par mois + suivi Google'],['Premium','79 € / mois','Jusqu\'à 2 h + rapport mensuel']];
+const care=[['Formule','Ce qui est inclus'],['Essentiel','1 modification par mois (30 min)'],['Pro','2 modifications par mois + suivi Google'],['Premium','Jusqu\'à 2 h par mois + rapport mensuel']];
 document.getElementById('care').innerHTML='<thead><tr>'+care[0].map(h=>`<th>${h}</th>`).join('')+'</tr></thead><tbody>'+care.slice(1).map(r=>'<tr>'+r.map((c,i)=>i?`<td>${c}</td>`:`<td><strong>${c}</strong></td>`).join('')+'</tr>').join('')+'</tbody>';
 
 const steps=[
@@ -336,13 +323,16 @@ document.getElementById('steps').innerHTML=steps.map(([t,d])=>`<div class="step"
 const faq=[
   ['Est-ce que je dois prendre un abonnement ?','Non. Vous payez votre site une fois. L\'entretien mensuel est une option, sans engagement, que vous pouvez arrêter avec un mois de préavis.'],
   ['À qui appartient le site ?','À vous, dès le paiement complet. Le nom de domaine est enregistré à votre nom et je vous remets les accès sur simple demande.'],
-  ['Que se passe-t-il après la première année ?','Avec l\'entretien, tout est inclus. Sans entretien, le renouvellement du domaine et de l\'hébergement coûte 120 € par an, ou je transfère gratuitement votre site chez l\'hébergeur de votre choix.'],
-  ['Je n\'ai pas de photos ni de textes, est-ce un problème ?','Non. Je rédige les textes avec vous à partir d\'un court échange, et une séance photo sur place est possible en option (200 €).'],
+  ['Que se passe-t-il après la première année ?','Avec l\'entretien, tout est inclus. Sans entretien, je renouvelle le domaine et l\'hébergement à la demande, ou je transfère gratuitement votre site chez l\'hébergeur de votre choix.'],
+  ['Je n\'ai pas de photos ni de textes, est-ce un problème ?','Non. Je rédige les textes avec vous à partir d\'un court échange, et une séance photo sur place est possible en option.'],
   ['Puis-je payer en plusieurs fois ?','Oui : 50 % à la commande et 50 % à la mise en ligne, ou en 3 fois sans frais.']
 ];
 document.getElementById('faqs').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const v=id=>document.getElementById(id).value;const body=`Prénom : ${v('c-pre')}\nNom : ${v('c-nom')}\nTéléphone : ${v('c-tel')}\nEntreprise : ${v('c-ent')}\nMétier : ${v('c-met')}\nOffre : ${v('c-off')}\n\n${v('c-msg')}`;window.location.href='mailto:atelier.vitrine.dijon@agentmail.to?subject='+encodeURIComponent('Demande de devis - '+v('c-pre')+' '+v('c-nom')+(v('c-ent')?' - '+v('c-ent'):''))+'&body='+encodeURIComponent(body);document.getElementById('ok').style.display='block';});
+const setMode=m=>{document.querySelector(`input[name=mode][value=${m}]`).checked=true;const c=m==='contact';document.getElementById('row-devis').style.display=c?'none':'';document.getElementById('f-title').textContent=c?'Prise de contact':'Demande de devis';document.querySelector('#f button[type=submit]').textContent=c?'Envoyer mon message':'Envoyer ma demande';};
+document.querySelectorAll('input[name=mode]').forEach(r=>r.addEventListener('change',()=>setMode(r.value)));
+document.querySelectorAll('a[data-mode]').forEach(a=>a.addEventListener('click',()=>setMode(a.dataset.mode)));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const v=id=>document.getElementById(id).value;const c=document.querySelector('input[name=mode]:checked').value==='contact';const nom=v('c-pre')+' '+v('c-nom')+(v('c-ent')?' - '+v('c-ent'):'');const body=c?`Prénom : ${v('c-pre')}\nNom : ${v('c-nom')}\nTéléphone : ${v('c-tel')}\nEntreprise : ${v('c-ent')}\n\n${v('c-msg')}`:`Prénom : ${v('c-pre')}\nNom : ${v('c-nom')}\nTéléphone : ${v('c-tel')}\nEntreprise : ${v('c-ent')}\nMétier : ${v('c-met')}\nOffre : ${v('c-off')}\n\n${v('c-msg')}`;window.location.href='mailto:atelier.vitrine.dijon@agentmail.to?subject='+encodeURIComponent((c?'Prise de contact - ':'Demande de devis - ')+nom)+'&body='+encodeURIComponent(body);document.getElementById('ok').style.display='block';});
 }
 </script>
 </body>
