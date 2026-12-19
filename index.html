@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atelier Vitrine Dijon – Sites internet pour artisans et commerçants</title>
-<meta name="description" content="Atelier Vitrine Dijon crée des sites vitrines pour artisans, commerçants et indépendants à Dijon : site payé une fois, entretien mensuel en option.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -219,6 +218,7 @@ label{display:grid;gap:6px;font-weight:500;font-size:15px}
 input,textarea,select{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
 .r2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 #ok{display:none;background:#fff4d1;color:#4a3200;border-radius:10px;padding:12px 14px}
+.ph{font-size:13px;color:var(--muted);margin-top:10px}
 @media(max-width:860px){.ct,.r2{grid-template-columns:1fr}}
 </style>
 <section id="contact">
@@ -235,16 +235,19 @@ input,textarea,select{font:inherit;font-size:16px;padding:12px 14px;border:1.5px
     <form id="f" novalidate>
       <h3 style="font-size:24px;margin:0">Demande de devis</h3>
       <div class="r2">
-        <label>Nom<input id="c-nom" autocomplete="name" required></label>
-        <label>Téléphone<input id="c-tel" type="tel" autocomplete="tel" required></label>
+        <label>Prénom<input id="c-pre" autocomplete="given-name" required></label>
+        <label>Nom<input id="c-nom" autocomplete="family-name" required></label>
       </div>
       <div class="r2">
+        <label>Téléphone<input id="c-tel" type="tel" autocomplete="tel" required></label>
         <label>Entreprise<input id="c-ent" autocomplete="organization"></label>
-        <label>Métier<input id="c-met" placeholder="Plombier, coiffeur…"></label>
       </div>
-      <label>Ce qui vous intéresse
-        <select id="c-off"><option>Page unique</option><option selected>Site vitrine</option><option>Site complet</option><option>Je ne sais pas encore</option></select>
-      </label>
+      <div class="r2">
+        <label>Métier<input id="c-met" placeholder="Plombier, coiffeur…"></label>
+        <label>Ce qui vous intéresse
+          <select id="c-off"><option>Page unique</option><option selected>Site vitrine</option><option>Site complet</option><option>Je ne sais pas encore</option></select>
+        </label>
+      </div>
       <label>Message<textarea id="c-msg" rows="4" placeholder="Votre activité, vos besoins, vos questions…"></textarea></label>
       <button class="btn" type="submit">Envoyer ma demande</button>
       <div id="ok" role="status">Merci ! Votre messagerie s’ouvre pour envoyer la demande. Vous pouvez aussi nous écrire à atelier.vitrine.dijon@agentmail.to.</div>
@@ -260,7 +263,7 @@ footer strong{color:#fff}
 <footer>
   <div class="wrap">
     <div><strong>Atelier Vitrine Dijon</strong> · SIRET 843 712 514 00028 · Dijon (21)</div>
-    <div>Prix indiqués hors taxes</div>
+    <div>Mentions légales · Politique de confidentialité · Prix HT</div>
   </div>
 </footer>
 
@@ -300,7 +303,7 @@ const faq=[
 ];
 document.getElementById('faqs').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const v=id=>document.getElementById(id).value;const body=`Nom : ${v('c-nom')}\nTéléphone : ${v('c-tel')}\nEntreprise : ${v('c-ent')}\nMétier : ${v('c-met')}\nOffre : ${v('c-off')}\n\n${v('c-msg')}`;window.location.href='mailto:atelier.vitrine.dijon@agentmail.to?subject='+encodeURIComponent('Demande de devis - '+v('c-ent'))+'&body='+encodeURIComponent(body);document.getElementById('ok').style.display='block';});
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const v=id=>document.getElementById(id).value;const body=`Prénom : ${v('c-pre')}\nNom : ${v('c-nom')}\nTéléphone : ${v('c-tel')}\nEntreprise : ${v('c-ent')}\nMétier : ${v('c-met')}\nOffre : ${v('c-off')}\n\n${v('c-msg')}`;window.location.href='mailto:atelier.vitrine.dijon@agentmail.to?subject='+encodeURIComponent('Demande de devis - '+v('c-pre')+' '+v('c-nom')+(v('c-ent')?' - '+v('c-ent'):''))+'&body='+encodeURIComponent(body);document.getElementById('ok').style.display='block';});
 }
 </script>
 </body>
