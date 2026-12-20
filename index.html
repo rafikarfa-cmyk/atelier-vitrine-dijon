@@ -57,7 +57,7 @@ nav a:hover{opacity:1;text-decoration:underline}
 <header>
   <div class="wrap">
     <a class="logo" href="#top"><svg viewBox="0 0 120 120" width="36" height="36" aria-hidden="true" focusable="false"><rect width="120" height="120" rx="28" fill="#6b1235"/><g fill="#e8b923"><circle cx="28" cy="42" r="8"/><circle cx="60" cy="42" r="8"/><circle cx="92" cy="42" r="8"/><rect x="20" y="26" width="16" height="16"/><rect x="52" y="26" width="16" height="16"/><rect x="84" y="26" width="16" height="16"/></g><g fill="#f2d36b"><circle cx="44" cy="42" r="8"/><circle cx="76" cy="42" r="8"/><rect x="36" y="26" width="16" height="16"/><rect x="68" y="26" width="16" height="16"/></g><rect x="27" y="57" width="66" height="38" rx="4" fill="none" stroke="#fff" stroke-width="5"/><g fill="#fff"><circle cx="35" cy="65" r="2.4"/><circle cx="42" cy="65" r="2.4"/><circle cx="49" cy="65" r="2.4"/></g><path d="M36 80h34M36 88h22" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M16 103h88" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>Atelier Vitrine Dijon</a>
-    <nav><a href="#offres">Offres</a><a href="#metiers">Métiers</a><a href="#methode">Méthode</a><a href="#faq">Questions</a><a href="#reserver">Payer un devis</a><a href="#contact" data-mode="contact">Contact</a></nav>
+    <nav><a href="#offres">Offres</a><a href="#metiers">Métiers</a><a href="#equipe">Qui sommes-nous</a><a href="#domaine">Nom de domaine</a><a href="#faq">Questions</a><a href="#reserver">Payer un devis</a><a href="#contact" data-mode="contact">Contact</a></nav>
     <a class="btn" href="#contact">Devis gratuit</a>
   </div>
 </header>
@@ -78,7 +78,7 @@ nav a:hover{opacity:1;text-decoration:underline}
   <div class="wrap hero">
     <div>
       <h1>Votre site internet, fait à Dijon, payé une fois</h1>
-      <p>Artisans, commerçants, indépendants : je crée votre site vitrine clé en main. Il vous appartient. Et si vous ne voulez rien gérer, je l'entretiens pour vous chaque mois.</p>
+      <p>Artisans, commerçants, indépendants : nous créons votre site vitrine à la main, avec vous. Il vous appartient. Et si vous ne voulez rien gérer, nous l'entretenons pour vous chaque mois.</p>
       <div class="cta"><a class="btn" href="#contact">Demander un devis gratuit</a><a class="btn line" href="#exemple">Voir un exemple</a></div>
       <div class="facts">
         <div><strong>24 h</strong>pour recevoir votre devis gratuit</div>
@@ -158,7 +158,7 @@ nav a:hover{opacity:1;text-decoration:underline}
     <div class="care">
       <div>
         <h3 style="font-size:26px">Entretien mensuel, si vous le souhaitez</h3>
-        <p class="lead" style="font-size:17px">Je m'occupe de tout : sécurité, sauvegardes, renouvellement du domaine et vos modifications (prix, horaires, photos, promotions). Un message ou un SMS suffit. Sans engagement, résiliable avec un mois de préavis.</p>
+        <p class="lead" style="font-size:17px">Nous nous occupons de tout : sécurité, sauvegardes, renouvellement du domaine et vos modifications (prix, horaires, photos, promotions). Un message ou un SMS suffit. Sans engagement, résiliable avec un mois de préavis.</p>
         <p class="note">Sans entretien, vous pouvez aussi faire appel à nous ponctuellement, ou transférer gratuitement votre site chez l'hébergeur de votre choix.</p>
       </div>
       <div class="scroll"><table id="care"></table></div>
@@ -248,6 +248,75 @@ nav a:hover{opacity:1;text-decoration:underline}
 @media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.steps{grid-template-columns:1fr}}
 </style>
+
+<style>
+#equipe{background:var(--soft)}
+.eq{display:grid;grid-template-columns:260px minmax(0,1fr);gap:40px;align-items:center}
+.eq-card{background:var(--wine);color:#fff;border-radius:24px;padding:30px 24px;text-align:center}
+.eq-av{width:120px;height:120px;margin:0 auto 14px;border-radius:50%;background:#2a0715;border:4px solid var(--mus);display:grid;place-items:center;font:800 52px Outfit,sans-serif;color:var(--mus)}
+.eq-card strong{display:block;font:800 26px Outfit,sans-serif}
+.eq-card span{opacity:.85;font-size:15px}
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:26px}
+.vals div{border-top:4px solid var(--wine);padding-top:14px}
+.vals b{font:800 28px Outfit,sans-serif;color:var(--wine)}
+.vals h3{font-size:19px;margin:4px 0 6px}
+.vals p{margin:0;color:var(--muted);font-size:15px}
+:root[data-theme=dark] .vals b{color:var(--mus)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .vals b{color:var(--mus)}}
+@media(max-width:860px){.eq{grid-template-columns:1fr}.vals{grid-template-columns:1fr}}
+</style>
+<section id="equipe">
+  <div class="wrap eq">
+    <div class="eq-card">
+      <div class="eq-av" aria-hidden="true">G</div>
+      <strong>Galeane</strong>
+      <span>Votre interlocutrice, du premier appel à la mise en ligne</span>
+    </div>
+    <div>
+      <h2>L'humain au centre, pas une machine</h2>
+      <p class="lead">Ici, aucun algorithme ne « génère » votre site. Après votre demande, Galeane vous rappelle pour comprendre votre métier, vos clients et votre façon de travailler. Ensuite, nous concevons et rédigeons votre site à la main, page par page, et vous le validez avec nous.</p>
+      <div class="vals">
+        <div><b>01</b><h3>Écoute</h3><p>Un vrai échange avant tout devis. Les prix sont fixés avec vous, selon votre projet.</p></div>
+        <div><b>02</b><h3>Fait main</h3><p>Textes, photos et mise en page choisis pour votre activité, pas un modèle tout fait.</p></div>
+        <div><b>03</b><h3>Proximité</h3><p>Une interlocutrice qui vous connaît et reste joignable après la mise en ligne.</p></div>
+      </div>
+      <p style="margin-top:24px"><a class="btn" href="#contact">Être rappelé par Galeane</a> <a class="btn line" href="apropos.html" style="margin-left:8px">En savoir plus</a></p>
+    </div>
+  </div>
+</section>
+
+<style>
+#domaine .dm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.dm-form{background:var(--soft);border-radius:20px;padding:26px}
+.dm-form label{display:block;font-weight:600;margin-bottom:8px}
+.dm-row{display:flex;gap:10px;flex-wrap:wrap}
+.dm-row input{flex:1 1 220px;min-height:50px;border-radius:12px;border:1px solid var(--line);padding:0 14px;font:inherit;background:var(--bg);color:var(--ink)}
+.dm-hint{color:var(--muted);font-size:14px;margin:8px 0 0}
+#dm-res{list-style:none;padding:0;margin:18px 0 0}
+#dm-res li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);font-size:17px}
+#dm-res .ext{color:var(--muted)}
+.pill{font-size:14px;font-weight:600;padding:4px 12px;border-radius:999px;white-space:nowrap}
+.pill.libre{background:#d8f3e2;color:#0f5a2c}.pill.pris{background:#f6d9dc;color:#8a1626}.pill.doute{background:#fbedc4;color:#6b4a00}
+#dm-cta{display:none;margin-top:18px}
+@media(max-width:860px){#domaine .dm{grid-template-columns:1fr}}
+</style>
+<section id="domaine">
+  <div class="wrap dm">
+    <div>
+      <h2>Votre nom de domaine est-il libre ?</h2>
+      <p class="lead">Tapez le nom de votre entreprise : nous regardons tout de suite s'il est disponible en .fr, .com, .pro et quelques autres extensions. Gratuit, sans inscription.</p>
+      <p class="dm-hint" style="margin-top:16px">Le .fr rassure vos clients en France. Le .com est à protéger si possible. Le .pro est une bonne solution si le .fr est pris.</p>
+    </div>
+    <form class="dm-form" id="dm-f">
+      <label for="dm-in">Nom de votre entreprise ou adresse souhaitée</label>
+      <div class="dm-row"><input id="dm-in" placeholder="Ex. : Martin Plomberie" autocomplete="organization" required><button class="btn" type="submit">Vérifier</button></div>
+      <p class="dm-hint">Espaces, accents et apostrophes sont retirés automatiquement. Résultat indicatif : nous confirmons la disponibilité avant de réserver.</p>
+      <ul id="dm-res" aria-live="polite"></ul>
+      <a class="btn" id="dm-cta" href="#contact">Réserver ce nom avec nous</a>
+    </form>
+  </div>
+</section>
+
 <section id="methode">
   <div class="wrap">
     <h2>Comment ça se passe</h2>
@@ -266,7 +335,7 @@ nav a:hover{opacity:1;text-decoration:underline}
   <div class="wrap ex">
     <div>
       <h2>Un exemple concret</h2>
-      <p>Voici le type de site que je réalise pour un artisan : bouton d'appel, services, zone d'intervention, photos de chantiers, horaires et formulaire de devis. L'entreprise de l'exemple est fictive.</p>
+      <p>Voici le type de site que nous réalisons pour un artisan : bouton d'appel, services, zone d'intervention, photos de chantiers, horaires et formulaire de devis. L'entreprise de l'exemple est fictive.</p>
       <div class="cta"><a class="btn" href="exemple.html">Voir l'exemple de site</a></div>
     </div>
     <svg viewBox="0 0 420 300" role="img" aria-label="Aperçu du site d'exemple d'un plombier">
@@ -341,8 +410,9 @@ form{position:relative}
   <div class="wrap ct">
     <div>
       <h2>Parlons de votre site</h2>
-      <p class="lead">Une question, un projet, ou simplement envie d'en savoir plus ? Écrivez-nous, sans engagement. Devis gratuit en 24 h, et nous nous déplaçons à Dijon et dans toute la métropole.</p>
+      <p class="lead">Une question, un projet, ou simplement envie d'en savoir plus ? Écrivez-nous, sans engagement : Galeane vous recontacte sous 48 h pour en parler avec vous. Le devis est gratuit, établi après cet échange.</p>
       <ul>
+        <li><strong>Votre contact</strong>Galeane</li>
         <li><strong>Société</strong>Atelier Vitrine Dijon</li>
         <li><strong>E-mail</strong>atelier.vitrine.dijon@agentmail.to</li>
         <li><strong>Zone</strong>Dijon et Côte-d'Or</li>
@@ -389,16 +459,16 @@ footer strong{color:#fff}
 <footer>
   <div class="wrap">
     <div><strong>Atelier Vitrine Dijon</strong> · Création de sites vitrines à Dijon (21)<br>TVA non applicable, art. 293 B du CGI</div>
-    <nav aria-label="Liens utiles" class="flinks"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="cgv.html">Conditions générales</a><a href="#metiers">Métiers</a></nav>
+    <nav aria-label="Liens utiles" class="flinks"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="cgv.html">Conditions générales</a><a href="#metiers">Métiers</a><a href="apropos.html">À propos</a><a href="carte-exemple.html">Carte de visite digitale</a></nav>
   </div>
 </footer>
 
 <script>
 {
 const why=[
-  ['Un interlocuteur local','Je suis à Dijon. On se rencontre, je comprends votre métier et je réponds au téléphone.'],
+  ['Une vraie personne','Galeane vous rappelle, comprend votre métier et reste votre interlocutrice du début à la fin.'],
   ['Votre site vous appartient','Vous payez une fois. Le site et le nom de domaine sont à votre nom, sans abonnement imposé.'],
-  ['Rien à gérer','Je m\'occupe des textes, de la mise en page, de Google et de l\'hébergement. Vous validez, c\'est tout.']
+  ['Rien à gérer','Nous nous occupons des textes, de la mise en page, de Google et de l\'hébergement. Vous validez, c\'est tout.']
 ];
 document.getElementById('why').innerHTML=why.map(([t,d])=>`<div><h3>${t}</h3><p>${d}</p></div>`).join('');
 
@@ -415,7 +485,7 @@ document.getElementById('care').innerHTML='<thead><tr>'+care[0].map(h=>`<th>${h}
 
 const ico=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const opts=[
-  [ico('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M7 11h6"/><rect x="15" y="10" width="3" height="3"/>'),'Carte de visite digitale','Une carte moderne avec QR code : vos clients enregistrent vos coordonnées en un geste.'],
+  [ico('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M7 11h6"/><rect x="15" y="10" width="3" height="3"/>'),'Carte de visite digitale','Une carte moderne avec QR code : vos clients enregistrent vos coordonnées en un geste. <a href="carte-exemple.html">Voir un exemple</a>'],
   [ico('<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>'),'Fiche Google','Création et optimisation de votre fiche Google pour apparaître sur la carte quand on vous cherche.'],
   [ico('<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3"/>'),'Prise de rendez-vous','Vos clients réservent en ligne, à toute heure, sans vous appeler.'],
   [ico('<path d="M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.8z"/>'),'QR code « Laissez un avis »','Un QR code à poser au comptoir ou sur vos factures pour récolter des avis Google.'],
@@ -425,23 +495,33 @@ const opts=[
 document.getElementById('opts').innerHTML=opts.map(([i,t,d])=>`<div class="opt">${i}<h3>${t}</h3><p>${d}</p></div>`).join('');
 
 const steps=[
-  ['On se rencontre','30 minutes chez vous ou par téléphone pour comprendre votre activité. Devis gratuit.'],
-  ['Création','Vous m\'envoyez vos photos et infos, je crée le site et j\'intègre vos corrections.'],
-  ['Maquette gratuite','Vous recevez votre devis et un aperçu de votre site. Vous ne réglez l\'acompte que s\'il vous plaît.'],
-  ['Mise en ligne','Votre site est en ligne et relié à Google. Vous choisissez ou non l\'entretien.']
+  ['Parlez-nous de votre activité','Remplissez le formulaire en 2 minutes : votre métier, votre ville, vos envies.'],
+  ['Galeane vous rappelle','Sous 48 h, un vrai échange pour comprendre vos clients et votre façon de travailler. Devis gratuit.'],
+  ['Maquette faite à la main','Nous concevons et rédigeons votre site nous-mêmes, sans génération automatique. Vous ne réglez l\'acompte que si la maquette vous plaît.'],
+  ['Mise en ligne et suivi','Votre site est en ligne et relié à Google. Galeane reste joignable, et l\'entretien reste une option.']
 ];
 document.getElementById('steps').innerHTML=steps.map(([t,d])=>`<div class="step"><h3>${t}</h3><p>${d}</p></div>`).join('');
 
 const faq=[
-  ['Puis-je voir mon site avant de payer ?','Oui. Après notre rencontre, vous recevez gratuitement un aperçu de votre page d\'accueil avec votre devis. Vous ne réglez l\'acompte que s\'il vous plaît.'],
+  ['Pourquoi vos prix ne sont-ils pas affichés ?','Parce que chaque projet est différent. Galeane fait d\'abord le point avec vous, puis vous recevez un devis précis et gratuit, sans surprise ni engagement.'],
+  ['Mon site est-il fait par une intelligence artificielle ?','Non. Votre site est pensé, mis en page et rédigé par une personne, à partir de votre échange avec Galeane. Pas de site généré en un clic.'],
+  ['Puis-je voir mon site avant de payer ?','Oui. Après votre échange avec Galeane, vous recevez gratuitement un aperçu de votre page d\'accueil avec votre devis. Vous ne réglez l\'acompte que s\'il vous plaît.'],
   ['Pourquoi pas un site en abonnement ?','Avec un abonnement, vous payez chaque mois tant que le site existe, et il s\'arrête si vous arrêtez de payer. Chez nous, vous payez une fois et le site vous appartient. L\'entretien reste une option, sans engagement.'],
   ['Est-ce que je dois prendre un abonnement ?','Non. Vous payez votre site une fois. L\'entretien mensuel est une option, sans engagement, que vous pouvez arrêter avec un mois de préavis.'],
-  ['À qui appartient le site ?','À vous, dès le paiement complet. Le nom de domaine est enregistré à votre nom et je vous remets les accès sur simple demande.'],
-  ['Que se passe-t-il après la première année ?','Avec l\'entretien, tout est inclus. Sans entretien, je renouvelle le domaine et l\'hébergement à la demande, ou je transfère gratuitement votre site chez l\'hébergeur de votre choix.'],
-  ['Je n\'ai pas de photos ni de textes, est-ce un problème ?','Non. Je rédige les textes avec vous à partir d\'un court échange, et une séance photo sur place est possible en option.'],
+  ['À qui appartient le site ?','À vous, dès le paiement complet. Le nom de domaine est enregistré à votre nom et nous vous remettons les accès sur simple demande.'],
+  ['Que se passe-t-il après la première année ?','Avec l\'entretien, tout est inclus. Sans entretien, nous renouvelons le domaine et l\'hébergement à la demande, ou nous transférons gratuitement votre site chez l\'hébergeur de votre choix.'],
+  ['Je n\'ai pas de photos ni de textes, est-ce un problème ?','Non. Nous rédigeons les textes avec vous à partir d\'un court échange, et une séance photo sur place est possible en option.'],
   ['Puis-je payer en plusieurs fois ?','Oui : 50 % à la commande et 50 % à la mise en ligne, ou en 3 fois sans frais.']
 ];
 document.getElementById('faqs').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+const slug=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/^https?:\/\//,'').replace(/^www\./,'').replace(/\.[a-z]{2,}$/,'').replace(/['’&]/g,'').replace(/[^a-z0-9-]+/g,'').replace(/^-+|-+$/g,'').slice(0,63);
+document.getElementById('dm-f').addEventListener('submit',async e=>{e.preventDefault();const n=slug(document.getElementById('dm-in').value);const ul=document.getElementById('dm-res'),cta=document.getElementById('dm-cta');cta.style.display='none';
+if(n.length<2){ul.innerHTML='<li>Entrez au moins deux lettres.</li>';return}
+const exts=['fr','com','pro','net','org','eu'];ul.innerHTML=exts.map(x=>`<li><span>${n}<span class="ext">.${x}</span></span><span class="pill doute" id="dm-${x}">Recherche…</span></li>`).join('');
+await Promise.all(exts.map(async x=>{const p=document.getElementById('dm-'+x);try{const r=await fetch('https://dns.google/resolve?name='+n+'.'+x+'&type=NS');const j=await r.json();
+if(j.Status===3){p.className='pill libre';p.textContent='Libre'}else if(j.Status===0){p.className='pill pris';p.textContent='Déjà pris'}else{p.textContent='À vérifier'}}catch(_){p.textContent='À vérifier'}}));
+const fr=document.getElementById('dm-fr');if(fr&&fr.textContent==='Libre'){cta.textContent='Réserver '+n+'.fr avec nous';cta.style.display='inline-flex';cta.onclick=()=>{const m=document.getElementById('c-msg');if(m&&!m.value)m.value='Nom de domaine souhaité : '+n+'.fr\n'}}});
 
 const setMode=m=>{document.querySelector(`input[name=mode][value=${m}]`).checked=true;const c=m==='contact';document.getElementById('row-devis').style.display=c?'none':'';document.getElementById('f-title').textContent=c?'Prise de contact':'Demande de devis';document.querySelector('#f button[type=submit]').textContent=c?'Envoyer mon message':'Envoyer ma demande';};
 document.querySelectorAll('input[name=mode]').forEach(r=>r.addEventListener('change',()=>setMode(r.value)));
