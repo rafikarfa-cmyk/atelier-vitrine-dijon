@@ -1,0 +1,28 @@
+:root{color-scheme:light dark;--bg:light-dark(#fff,#170a10);--ink:light-dark(#1c0d13,#f6ecef);--muted:light-dark(#6a5059,#c4a9b2);--wine:#6b1235;--soft:light-dark(#f7eef1,#26111a);--mus:#e8b923;--line:light-dark(#ecdce2,#3a1d29)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+header{background:var(--wine);color:#fff}
+header .wrap{max-width:1180px;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;background:var(--mus);color:#2a1300;font-weight:600;text-decoration:none}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--mus);outline-offset:2px}
+main{padding:48px 0 64px}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.1;margin:0 0 16px}
+h2{font-size:24px;line-height:1.2;margin:36px 0 10px}
+p,li{color:var(--ink)}
+.lead{font-size:19px;color:var(--muted)}
+.box{background:var(--soft);border-radius:16px;padding:22px 24px;margin:28px 0}
+.check{list-style:none;padding:0}
+.check li{padding:8px 0 8px 32px;position:relative;border-bottom:1px solid var(--line)}
+.check li::before{content:"";position:absolute;left:4px;top:15px;width:14px;height:8px;border-left:3px solid var(--wine);border-bottom:3px solid var(--wine);transform:rotate(-45deg)}
+.muted{color:var(--muted);font-size:15px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.cta a.line{background:transparent;border:2px solid currentColor;color:inherit}
+.legal h2{font-size:21px}
+footer{background:#2a0715;color:#d9c2ca;padding:32px 0;font-size:14px}
+footer .wrap{max-width:1180px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer strong{color:#fff}
+footer nav{display:flex;gap:18px;flex-wrap:wrap}
+@media (prefers-color-scheme:dark){.check li::before{border-color:var(--mus)}}
