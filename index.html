@@ -440,6 +440,11 @@ form{position:relative}
           <select id="c-off"><option>Page unique</option><option selected>Site vitrine</option><option>Site complet</option><option>Je ne sais pas encore</option></select>
         </label>
       </div>
+      <div class="r2" id="row-devis2">
+        <label>Avez-vous déjà un site ?<select id="c-site"><option value="">Choisir…</option><option>Non, pas encore</option><option>Oui, mais il faut le refaire</option><option>Seulement une page Facebook ou Google</option></select></label>
+        <label>Pour quand ?<select id="c-delai"><option value="">Choisir…</option><option>Le plus vite possible</option><option>Dans le mois</option><option>Dans les 3 mois</option><option>Je me renseigne</option></select></label>
+      </div>
+      <label>Comment nous avez-vous connus ?<select id="c-src"><option value="">Choisir…</option><option>Recherche Google</option><option>Carte de visite ou flyer</option><option>QR code</option><option>Bouche-à-oreille</option><option>Réseaux sociaux</option><option>Autre</option></select></label>
       <label>Message<textarea id="c-msg" rows="4" placeholder="Votre activité, vos besoins, vos questions…"></textarea></label>
       <input type="text" id="c-hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
       <label class="rgpd"><input type="checkbox" id="c-ok" required><span>J'accepte que mes informations soient utilisées pour me recontacter au sujet de ma demande (<a href="confidentialite.html">confidentialité</a>).</span></label>
@@ -524,7 +529,7 @@ await Promise.all(exts.map(async x=>{const p=document.getElementById('dm-'+x);tr
 if(j.Status===3){p.className='pill libre';p.textContent='Libre'}else if(j.Status===0){p.className='pill pris';p.textContent='Déjà pris'}else{p.textContent='À vérifier'}}catch(_){p.textContent='À vérifier'}}));
 const fr=document.getElementById('dm-fr');if(fr&&fr.textContent==='Libre'){cta.textContent='Réserver '+n+'.fr avec nous';cta.style.display='inline-flex';cta.onclick=()=>{const m=document.getElementById('c-msg');if(m&&!m.value)m.value='Nom de domaine souhaité : '+n+'.fr\n'}}});
 
-const setMode=m=>{document.querySelector(`input[name=mode][value=${m}]`).checked=true;const c=m==='contact';document.getElementById('row-devis').style.display=c?'none':'';document.getElementById('f-title').textContent=c?'Prise de contact':'Demande de devis';document.querySelector('#f button[type=submit]').textContent=c?'Envoyer mon message':'Envoyer ma demande';};
+const setMode=m=>{document.querySelector(`input[name=mode][value=${m}]`).checked=true;const c=m==='contact';document.getElementById('row-devis').style.display=c?'none':'';document.getElementById('row-devis2').style.display=c?'none':'';document.getElementById('f-title').textContent=c?'Prise de contact':'Demande de devis';document.querySelector('#f button[type=submit]').textContent=c?'Envoyer mon message':'Envoyer ma demande';};
 document.querySelectorAll('input[name=mode]').forEach(r=>r.addEventListener('change',()=>setMode(r.value)));
 document.querySelectorAll('a[data-mode]').forEach(a=>a.addEventListener('click',()=>setMode(a.dataset.mode)));
 document.getElementById('f').addEventListener('submit',async e=>{e.preventDefault();const f=e.target;const v=id=>document.getElementById(id).value.trim();const ok=document.getElementById('ok'),err=document.getElementById('err'),b=f.querySelector('button[type=submit]');err.style.display='none';
@@ -532,13 +537,14 @@ if(!f.checkValidity()){f.reportValidity();return}
 if(v('c-hp'))return;
 const c=document.querySelector('input[name=mode]:checked').value==='contact';const nom=v('c-pre')+' '+v('c-nom')+(v('c-ent')?' - '+v('c-ent'):'');const subject=(c?'Prise de contact - ':'Demande de devis - ')+nom;
 const data={_subject:subject,_template:'basic',_captcha:'false','Prénom':v('c-pre'),'Nom':v('c-nom'),'Téléphone':v('c-tel'),email:v('c-mail'),'Entreprise':v('c-ent')};
-if(!c){data['Métier']=v('c-met');data['Offre']=v('c-off')}data['Message']=v('c-msg');data['Type']=c?'Prise de contact':'Demande de devis';
+if(!c){data['Métier']=v('c-met');data['Offre']=v('c-off');data['Site actuel']=v('c-site');data['Délai']=v('c-delai')}data['Connu par']=v('c-src');data['Message']=v('c-msg');data['Type']=c?'Prise de contact':'Demande de devis';
 const body=Object.entries(data).filter(([k])=>!k.startsWith('_')).map(([k,x])=>(k==='email'?'E-mail':k)+' : '+x).join('\n');
 const old=b.textContent;b.disabled=true;b.textContent='Envoi en cours…';
-const L={'Prénom':'Prénom','Nom':'Nom','Téléphone':'Téléphone','email':'E-mail','Entreprise':'Entreprise','Métier':'Métier','Offre':'Formule souhaitée','Message':'Message du client'};
+const L={'Prénom':'Prénom','Nom':'Nom','Téléphone':'Téléphone','email':'E-mail','Entreprise':'Entreprise','Métier':'Métier','Offre':'Formule souhaitée','Site actuel':'A déjà un site ?','Délai':'Délai souhaité','Connu par':'Nous a connus par','Message':'Message du client'};
 const w={access_key:'c26d4b9c-2084-4b4e-9260-a0fc7abdcf90',subject:(c?'Nouvelle prise de contact – ':'Nouvelle demande de devis – ')+nom,from_name:'Atelier Vitrine Dijon – Site internet',replyto:data.email,'Type de demande':c?'Prise de contact':'Demande de devis'};
 for(const k in L){if(data[k]!==undefined)w[L[k]]=data[k]||'(non renseigné)'}
 w['À faire']=c?'Répondre au client (bouton Répondre de ce mail)':'Rappeler le client sous 48 h et préparer la maquette gratuite';
+if(data['Délai']==='Le plus vite possible')w['À faire']='PRIORITAIRE – rappeler le client aujourd\'hui';
 w['Reçu le']=new Date().toLocaleString('fr-FR',{dateStyle:'full',timeStyle:'short'});
 w['Envoyé depuis la page']=location.href.split('#')[0];
 w['Appareil du client']=/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)?'Téléphone':'Ordinateur';
