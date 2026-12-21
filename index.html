@@ -442,7 +442,7 @@ form{position:relative}
       </div>
       <label>Message<textarea id="c-msg" rows="4" placeholder="Votre activité, vos besoins, vos questions…"></textarea></label>
       <input type="text" id="c-hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
-      <label class="rgpd"><input type="checkbox" id="c-ok" required> J'accepte que mes informations soient utilisées pour me recontacter au sujet de ma demande (<a href="confidentialite.html">confidentialité</a>).</label>
+      <label class="rgpd"><input type="checkbox" id="c-ok" required><span>J'accepte que mes informations soient utilisées pour me recontacter au sujet de ma demande (<a href="confidentialite.html">confidentialité</a>).</span></label>
       <button class="btn" type="submit">Envoyer ma demande</button>
       <p id="err" role="alert" style="display:none;color:#b3261e;margin:0"></p>
       <div id="ok" role="status"></div>
@@ -535,11 +535,12 @@ const data={_subject:subject,_template:'basic',_captcha:'false','Prénom':v('c-p
 if(!c){data['Métier']=v('c-met');data['Offre']=v('c-off')}data['Message']=v('c-msg');data['Type']=c?'Prise de contact':'Demande de devis';
 const body=Object.entries(data).filter(([k])=>!k.startsWith('_')).map(([k,x])=>(k==='email'?'E-mail':k)+' : '+x).join('\n');
 const old=b.textContent;b.disabled=true;b.textContent='Envoi en cours…';
-try{const r=await fetch('https://formsubmit.co/ajax/atelier.vitrine.dijon@agentmail.to',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});const j=await r.json().catch(()=>({}));
+const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),45000),tw=setTimeout(()=>{b.textContent='Envoi en cours, quelques secondes…'},4000);
+try{const r=await fetch('https://formsubmit.co/ajax/atelier.vitrine.dijon@agentmail.to',{method:'POST',signal:ac.signal,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});const j=await r.json().catch(()=>({}));
 if(!r.ok||String(j.success)!=='true')throw new Error(j.message||'envoi');
 f.querySelectorAll('input:not([type=radio]):not([type=checkbox]),textarea').forEach(i=>i.value='');ok.textContent='Merci '+data['Prénom']+' ! Votre '+(c?'message':'demande')+' est bien envoyé'+(c?'':'e')+'. Vous recevrez une réponse par e-mail.';ok.style.display='block';}
-catch(x){err.innerHTML='L\'envoi n\'a pas abouti. <a href="mailto:contact@atelier-vitrine-dijon.fr?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)+'">Cliquez ici pour nous écrire directement</a>.';err.style.display='block';}
-finally{b.disabled=false;b.textContent=old}});
+catch(x){err.innerHTML='L\'envoi n\'a pas abouti. <a href="mailto:contact@atelier-vitrine-dijon.fr?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)+'">Cliquez ici pour nous écrire directement</a> ou écrivez à contact@atelier-vitrine-dijon.fr.';err.style.display='block';}
+finally{clearTimeout(tm);clearTimeout(tw);b.disabled=false;b.textContent=old}});
 }
 </script>
 </body>
