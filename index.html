@@ -73,6 +73,13 @@ nav a:hover{opacity:1;text-decoration:underline}
 .facts div{font-size:14px;opacity:.85}
 .facts strong{display:block;font-family:Outfit,sans-serif;font-size:30px;color:var(--mus);opacity:1}
 .hero svg{width:100%;height:auto;display:block}
+.hero-vis{position:relative}
+.pills{position:absolute;inset:0;pointer-events:none}
+.pills span{position:absolute;display:flex;align-items:center;gap:8px;background:#fff;color:#2a0715;font:700 15px Inter,Arial,sans-serif;padding:10px 14px;border-radius:999px;box-shadow:0 10px 24px rgba(20,0,10,.28)}
+.pills span::before{content:"";width:20px;height:20px;border-radius:50%;background:var(--mus) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3.2L15 7' stroke='%236b1235' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat;flex:none}
+.pills span:nth-child(1){top:6%;left:-2%}.pills span:nth-child(2){top:40%;left:-6%}.pills span:nth-child(3){top:30%;right:0}
+.nocost{font-size:15px!important;opacity:.9;margin:-10px 0 22px}
+@media(max-width:860px){.pills span{font-size:13px;padding:8px 11px}.pills span:nth-child(2){left:0}}
 @media(max-width:860px){.hero{grid-template-columns:1fr}.facts{padding-bottom:10px}}
 </style>
 <section id="top">
@@ -81,12 +88,15 @@ nav a:hover{opacity:1;text-decoration:underline}
       <h1>Votre site internet, fait à Dijon, payé une fois</h1>
       <p>Artisans, commerçants, indépendants : nous créons votre site vitrine à la main, avec vous. Il vous appartient. Et si vous ne voulez rien gérer, nous l'entretenons pour vous chaque mois.</p>
       <div class="cta"><a class="btn" href="#contact">Demander un devis gratuit</a><a class="btn line" href="#exemple">Voir un exemple</a></div>
+      <p class="nocost">Sans engagement · Gratuit · Sur mesure</p>
       <div class="facts">
         <div><strong>24 h</strong>pour recevoir votre devis gratuit</div>
         <div><strong>0 risque</strong>maquette gratuite avant de payer</div>
         <div><strong>100 %</strong>propriétaire de votre site</div>
       </div>
     </div>
+    <div class="hero-vis">
+    <div class="pills" aria-hidden="true"><span>Plus de clients</span><span>Plus de crédibilité</span><span>Zéro souci technique</span></div>
     <svg viewBox="0 0 560 430" role="img" aria-label="Illustration : un ordinateur portable et un téléphone affichant le site d'un artisan">
       <rect x="20" y="40" width="440" height="290" rx="18" fill="#2a0715"/>
       <rect x="36" y="56" width="408" height="258" rx="8" fill="#fff"/>
@@ -110,6 +120,40 @@ nav a:hover{opacity:1;text-decoration:underline}
       <circle cx="510" cy="60" r="34" fill="#e8b923"/>
       <path d="M496 60l10 10 18-20" stroke="#6b1235" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>
+    </div>
+  </div>
+</section>
+
+<style>
+#atouts{padding-bottom:20px}
+.chk{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:18px}
+.chk li{background:var(--soft);border-radius:16px;padding:20px 18px 18px 58px;position:relative}
+.chk li::before{content:"";position:absolute;left:16px;top:20px;width:28px;height:28px;border-radius:50%;background:var(--wine) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3.2L15 7' stroke='%23e8b923' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+.chk strong{display:block;font:700 18px Outfit,Inter,sans-serif;margin-bottom:4px}
+.chk span{color:var(--muted);font-size:15px}
+.ctaband{margin:34px auto 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:var(--wine);color:#fff;border-radius:18px;padding:22px 26px}
+.ctaband p{margin:0;font:700 20px Outfit,Inter,sans-serif}
+.ctaband small{display:block;font:400 14px Inter,sans-serif;opacity:.85;margin-top:2px}
+</style>
+<section id="atouts">
+  <div class="wrap">
+    <h2>Ce que vous gagnez avec Atelier Vitrine Dijon</h2>
+    <ul class="chk">
+      <li><strong>Maquette gratuite</strong><span>Vous voyez votre site avant de payer quoi que ce soit.</span></li>
+      <li><strong>Un site à vous, pour toujours</strong><span>Payé une seule fois, pas de location ni d'abonnement obligatoire.</span></li>
+      <li><strong>Trouvé sur Google</strong><span>Pensé pour votre métier et votre ville, dès la mise en ligne.</span></li>
+      <li><strong>Modifié sur simple demande</strong><span>Un horaire, une photo, un tarif : on s'en occupe.</span></li>
+      <li><strong>Une interlocutrice à Dijon</strong><span>Galeane vous accompagne, du premier appel à la mise en ligne.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="metiers">
+  <div class="wrap">
+    <h2>Vous êtes… ?</h2>
+    <p class="lead">Chaque métier a ses besoins : un bouton d'appel pour un dépanneur, une carte pour un restaurant, la réservation pour un salon. Choisissez votre métier pour voir ce que contiendrait votre site.</p>
+    <div class="mets"><a href="site-internet-plombier-dijon.html">Plombiers et chauffagistes</a><a href="site-internet-electricien-dijon.html">Électriciens</a><a href="site-internet-macon-dijon.html">Maçons et artisans du bâtiment</a><a href="site-internet-menuisier-dijon.html">Menuisiers et ébénistes</a><a href="site-internet-coiffeur-dijon.html">Salons de coiffure et barbiers</a><a href="site-internet-institut-beaute-dijon.html">Instituts de beauté et esthéticiennes</a><a href="site-internet-restaurant-dijon.html">Restaurants, bars et traiteurs</a><a href="site-internet-commerce-dijon.html">Commerces de proximité</a></div>
+    <div class="ctaband"><p>Votre métier n'est pas dans la liste ?<small>Nous créons des sites pour tous les indépendants : demandez simplement.</small></p><a class="btn" href="#contact">Demander un devis gratuit</a></div>
   </div>
 </section>
 
@@ -165,6 +209,7 @@ nav a:hover{opacity:1;text-decoration:underline}
       <div class="scroll"><table id="care"></table></div>
     </div>
   </div>
+  <div class="wrap"><div class="ctaband"><p>Une question sur les formules ?<small>Devis gratuit et sans engagement, réponse sous 24 h.</small></p><a class="btn" href="#contact">Demander un devis gratuit</a></div></div>
 </section>
 
 
@@ -232,13 +277,7 @@ nav a:hover{opacity:1;text-decoration:underline}
 @media(max-width:860px){.mets{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.mets{grid-template-columns:1fr}}
 </style>
-<section id="metiers">
-  <div class="wrap">
-    <h2>Un site pensé pour votre métier</h2>
-    <p class="lead">Chaque métier a ses besoins : un bouton d'appel pour un dépanneur, une carte pour un restaurant, la réservation pour un salon. Voyez ce que contiendrait votre site.</p>
-    <div class="mets"><a href="site-internet-plombier-dijon.html">Plombiers et chauffagistes</a><a href="site-internet-electricien-dijon.html">Électriciens</a><a href="site-internet-macon-dijon.html">Maçons et artisans du bâtiment</a><a href="site-internet-menuisier-dijon.html">Menuisiers et ébénistes</a><a href="site-internet-coiffeur-dijon.html">Salons de coiffure et barbiers</a><a href="site-internet-institut-beaute-dijon.html">Instituts de beauté et esthéticiennes</a><a href="site-internet-restaurant-dijon.html">Restaurants, bars et traiteurs</a><a href="site-internet-commerce-dijon.html">Commerces de proximité</a></div>
-  </div>
-</section>
+
 
 <style>
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:32px;counter-reset:s}
@@ -351,6 +390,7 @@ nav a:hover{opacity:1;text-decoration:underline}
       <g fill="#ff6b4a"><circle cx="44" cy="206" r="12"/><circle cx="174" cy="206" r="12"/><circle cx="304" cy="206" r="12"/></g>
     </svg>
   </div>
+  <div class="wrap"><div class="ctaband"><p>Envie du même pour votre activité ?<small>Maquette gratuite avant tout paiement.</small></p><a class="btn" href="#contact">Demander un devis gratuit</a></div></div>
 </section>
 
 <style>
