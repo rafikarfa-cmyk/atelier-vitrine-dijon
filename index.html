@@ -423,6 +423,20 @@ details p{color:var(--muted);margin:10px 0 0}
       <a class="btn" href="https://buy.stripe.com/fZu8wP8VZc4ha4CaFe6g806" target="_blank" rel="noopener">Régler mon devis</a>
     </div>
     <p class="note">TVA non applicable, art. 293 B du CGI. Paiement traité par Stripe, nous ne voyons jamais vos données de carte.</p>
+<style>
+.trust{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.trust li{display:flex;gap:12px;align-items:flex-start;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;font-size:15px}
+.trust li>svg{flex:none;color:var(--wine);margin-top:2px}
+:root[data-theme=dark] .trust li>svg{color:var(--mus)}
+.trust b{display:block;font-size:16px}
+.trust span{color:var(--muted)}
+.ftrust{font-size:13px;opacity:.8;margin-top:8px}
+</style>
+    <ul class="trust" aria-label="Sécurité">
+      <li><svg viewBox='0 0 24 24' width='22' height='22' aria-hidden='true'><rect x='4' y='10' width='16' height='11' rx='2.5' fill='currentColor'/><path d='M8 10V7a4 4 0 0 1 8 0v3' stroke='currentColor' stroke-width='2.4' fill='none'/></svg><div><b>Site sécurisé (HTTPS)</b><span>Tous les échanges avec le site sont chiffrés.</span></div></li>
+      <li><svg viewBox='0 0 24 24' width='22' height='22' aria-hidden='true'><rect x='2.5' y='5' width='19' height='14' rx='2.5' fill='none' stroke='currentColor' stroke-width='2.2'/><path d='M2.5 10h19' stroke='currentColor' stroke-width='2.6'/><path d='M6 15h4' stroke='currentColor' stroke-width='2.2' stroke-linecap='round'/></svg><div><b>Paiement par Stripe</b><span>Prestataire certifié PCI-DSS niveau 1, le plus haut niveau de sécurité bancaire. 3D Secure.</span></div></li>
+      <li><svg viewBox='0 0 24 24' width='22' height='22' aria-hidden='true'><path d='M12 3l8 3v6c0 4.6-3.4 8.3-8 9-4.6-.7-8-4.4-8-9V6z' fill='none' stroke='currentColor' stroke-width='2.2' stroke-linejoin='round'/><path d='M8.5 12l2.4 2.4L15.5 9.8' stroke='currentColor' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg><div><b>Vie privée respectée</b><span>Statistiques anonymes, sans cookie, hébergées dans l'Union européenne.</span></div></li>
+    </ul>
   </div>
 </section>
 
@@ -504,7 +518,7 @@ footer strong{color:#fff}
 </style>
 <footer>
   <div class="wrap">
-    <div><strong>Atelier Vitrine Dijon</strong> · Création de sites vitrines à Dijon (21)<br>TVA non applicable, art. 293 B du CGI</div>
+    <div><strong>Atelier Vitrine Dijon</strong> · Création de sites vitrines à Dijon (21)<br>TVA non applicable, art. 293 B du CGI<div class="ftrust">🔒 Site sécurisé HTTPS · Paiement Stripe certifié PCI-DSS · Statistiques anonymes sans cookie</div></div>
     <nav aria-label="Liens utiles" class="flinks"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="cgv.html">Conditions générales</a><a href="#metiers">Métiers</a><a href="apropos.html">À propos</a><a href="carte-exemple.html">Carte de visite digitale</a></nav>
   </div>
 </footer>
