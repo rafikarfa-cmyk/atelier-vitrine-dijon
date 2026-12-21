@@ -535,9 +535,9 @@ const data={_subject:subject,_template:'basic',_captcha:'false','Prénom':v('c-p
 if(!c){data['Métier']=v('c-met');data['Offre']=v('c-off')}data['Message']=v('c-msg');data['Type']=c?'Prise de contact':'Demande de devis';
 const body=Object.entries(data).filter(([k])=>!k.startsWith('_')).map(([k,x])=>(k==='email'?'E-mail':k)+' : '+x).join('\n');
 const old=b.textContent;b.disabled=true;b.textContent='Envoi en cours…';
-data._cc='contact@atelier-vitrine-dijon.fr';data._replyto=data.email;
-const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),20000),tw=setTimeout(()=>{b.textContent='Envoi en cours, quelques secondes…'},4000);
-try{const r=await fetch('https://formsubmit.co/ajax/atelier.vitrine.dijon@agentmail.to',{method:'POST',signal:ac.signal,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});const j=await r.json().catch(()=>({}));if(!r.ok||String(j.success)!=='true')throw new Error('envoi');
+const w={access_key:'c26d4b9c-2084-4b4e-9260-a0fc7abdcf90',subject:subject,from_name:'Site Atelier Vitrine Dijon',replyto:data.email};Object.entries(data).forEach(([k,x])=>{if(!k.startsWith('_'))w[k]=x});
+const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),25000),tw=setTimeout(()=>{b.textContent='Envoi en cours, quelques secondes…'},4000);
+try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',signal:ac.signal,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(w)});const j=await r.json().catch(()=>({}));if(!r.ok||String(j.success)!=='true')throw new Error('envoi');
 f.querySelectorAll('input:not([type=radio]):not([type=checkbox]),textarea').forEach(i=>i.value='');ok.textContent='Merci '+data['Prénom']+' ! Votre '+(c?'message':'demande')+' est bien envoyé'+(c?'':'e')+'. Vous recevrez une réponse par e-mail.';ok.style.display='block';}
 catch(x){err.innerHTML='L\'envoi n\'a pas abouti. <a href="mailto:contact@atelier-vitrine-dijon.fr?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)+'">Cliquez ici pour nous écrire directement</a> ou écrivez à contact@atelier-vitrine-dijon.fr.';err.style.display='block';}
 finally{clearTimeout(tm);clearTimeout(tw);b.disabled=false;b.textContent=old}});
