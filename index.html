@@ -370,10 +370,10 @@ nav a:hover{opacity:1;text-decoration:underline}
 @media(max-width:760px){.dm{grid-template-columns:1fr}}
 </style>
 <style>
-.sumup{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:28px;padding:26px 28px;border-radius:20px;background:#fff8e6;border:1.5px solid var(--mus)}
+.sumup{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:28px;padding:26px 28px;border-radius:20px;background:light-dark(#fff8e6,rgba(232,185,35,.08));color:var(--ink);border:1.5px solid var(--mus)}
 .sumup h3{margin:8px 0 6px;font-size:22px}
 .sumup p{margin:0 0 8px}
-.sumup small{color:#6b7280;font-size:13px}
+.sumup small{color:var(--muted);font-size:13px}
 .sumup-b{display:inline-block;padding:3px 10px;border-radius:20px;background:var(--wine);color:#fff;font:700 12px Outfit,sans-serif;letter-spacing:.5px;text-transform:uppercase}
 .sumup .btn{flex:none}
 @media(max-width:700px){.sumup{flex-direction:column;align-items:flex-start}}
@@ -719,6 +719,99 @@ f.querySelectorAll('input:not([type=radio]):not([type=checkbox]),textarea').forE
 catch(x){err.innerHTML='L\'envoi n\'a pas abouti. <a href="mailto:contact@atelier-vitrine-dijon.fr?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)+'">Cliquez ici pour nous écrire directement</a> ou écrivez à contact@atelier-vitrine-dijon.fr.';err.style.display='block';}
 finally{clearTimeout(tm);clearTimeout(tw);b.disabled=false;b.textContent=old}});
 }
+</script>
+<!-- FX-FETES : ambiance de fin d'année, s'arrête seule le 1er janvier 2027 à 2 h (heure de Paris) + compteurs animés -->
+<style>
+.facts strong,.vals b{font-variant-numeric:tabular-nums}
+.fx-pop{animation:fxPop .7s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes fxPop{0%{transform:scale(.3);opacity:0}100%{transform:none;opacity:1}}
+.vals b{display:inline-block}
+#fx-c{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:4}
+#fx-c.top{z-index:101}
+html.fx-open{overflow:hidden}
+#fx-s{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:28px 22px;overflow:auto;color:#fff;background:radial-gradient(900px 520px at 12% 0%,rgba(232,185,35,.20),transparent 60%),radial-gradient(1100px 700px at 100% 100%,#8a1a45,transparent 62%),#24060f;font-family:Inter,system-ui,sans-serif;transition:opacity .5s,transform .5s}
+#fx-s.out{opacity:0;transform:scale(1.03);pointer-events:none}
+.fx-w{max-width:780px;width:100%}
+.fx-k{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#e8b923;font-weight:700}
+.fx-k::before{content:"";width:34px;height:2px;background:#e8b923}
+.fx-t{font-family:Outfit,Inter,sans-serif;font-weight:800;font-size:clamp(40px,7.4vw,84px);line-height:1.02;letter-spacing:-.02em;margin:18px 0 10px;color:#fff}
+.fx-t span{display:inline-block;opacity:0;transform:translateY(.45em);animation:fxUp .7s cubic-bezier(.2,.8,.2,1) forwards}
+.fx-t em{font-style:normal;color:#e8b923}
+@keyframes fxUp{to{opacity:1;transform:none}}
+.fx-y{font-family:Outfit,Inter,sans-serif;font-weight:800;font-size:clamp(26px,4vw,40px);margin:0 0 16px;opacity:0;animation:fxUp .6s .7s forwards}
+.fx-yr{display:inline-block;height:1.1em;line-height:1.1em;overflow:hidden;vertical-align:bottom;color:#e8b923}
+.fx-yr i{display:block;font-style:normal;transition:transform .9s cubic-bezier(.7,0,.2,1)}
+.fx-yr b{display:block;height:1.1em}
+.fx-yr.go i{transform:translateY(-1.1em)}
+.fx-p{font-size:clamp(16px,2.2vw,19px);line-height:1.55;color:rgba(255,255,255,.84);max-width:600px;margin:0}
+.fx-l{list-style:none;padding:0;margin:24px 0 30px;border-top:1px solid rgba(255,255,255,.15)}
+.fx-l li{display:flex;gap:18px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.15);font-size:15px;opacity:0;transform:translateY(.45em);animation:fxUp .6s forwards}
+.fx-l b{color:#e8b923;font-family:Outfit,sans-serif;min-width:24px}
+.fx-b{display:inline-flex;align-items:center;gap:10px;background:#e8b923;color:#2a0715;border:0;border-radius:999px;padding:15px 28px;font:700 16px Inter,sans-serif;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.fx-b:hover,.fx-b:focus-visible{transform:translateY(-2px);box-shadow:0 10px 30px rgba(232,185,35,.35)}
+.fx-x{position:absolute;top:16px;right:16px;background:rgba(255,255,255,.1);border:0;color:#fff;width:44px;height:44px;border-radius:50%;font-size:24px;line-height:1;cursor:pointer}
+.fx-bar{position:absolute;left:0;bottom:0;height:3px;background:#e8b923;animation:fxBar 9s linear forwards}
+@keyframes fxBar{from{width:0}to{width:100%}}
+@media (prefers-reduced-motion:reduce){.fx-t span,.fx-l li,.fx-y{animation:none;opacity:1;transform:none}.fx-bar{display:none}}
+</style>
+<script>
+(function(){
+var END=Date.UTC(2027,0,1,1,0,0),NY=Date.UTC(2026,11,31,23,0,0),q=location.search,now=Date.now();
+if(/[?&]fx=ny/.test(q))now=NY+60000;else if(/[?&]fx=1/.test(q))now=Math.min(now,NY-60000);
+var on=now<END,ny=on&&now>=NY,rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,html=document.documentElement;
+var ran=false;
+function counters(){if(ran)return;ran=true;
+ var f=[].slice.call(document.querySelectorAll('.facts strong')),v=[].slice.call(document.querySelectorAll('.vals b'));
+ if(rm||!('IntersectionObserver' in window))return;
+ f.forEach(function(el){var m=el.textContent.match(/^(\d+)(.*)$/);if(!m)return;el.dataset.n=m[1];el.dataset.s=m[2];if(+m[1]>0)el.textContent='0'+m[2];});
+ function run(el){if(el.dataset.n===undefined)return;var n=+el.dataset.n,s=el.dataset.s;if(n===0){el.classList.add('fx-pop');return}
+  var d=1600,t0=performance.now();(function st(t){var p=Math.min(1,(t-t0)/d),e=1-Math.pow(1-p,3);el.textContent=Math.round(n*e)+s;if(p<1)requestAnimationFrame(st)})(t0)}
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);
+  if(e.target.tagName==='B'){e.target.style.animationDelay=(v.indexOf(e.target)*0.18)+'s';e.target.classList.add('fx-pop')}else run(e.target)})},{threshold:.6});
+ f.concat(v).forEach(function(el){io.observe(el)});
+}
+if(!on){counters();return}
+var cv,ctx,W,H,P=[],fw=null,last=0;
+if(!rm){cv=document.createElement('canvas');cv.id='fx-c';cv.setAttribute('aria-hidden','true');document.body.appendChild(cv);ctx=cv.getContext('2d');
+ var rs=function(){var d=Math.min(window.devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0)};rs();addEventListener('resize',rs);
+ var GOLD=['#e8b923','#f3d36b','#ffffff','#c2185b','#e8b923'];
+ var flake=function(top){return{t:'s',x:Math.random()*W,y:top?Math.random()*H:-10,r:1.2+Math.random()*2.2,vy:.35+Math.random()*.7,ph:Math.random()*6.28,c:Math.random()<.65?'rgba(232,185,35,.6)':'rgba(194,24,91,.35)'}};
+ var nf=W<700?22:40;for(var i=0;i<nf;i++)P.push(flake(true));
+ window.__fxConf=function(n){for(var i=0;i<n;i++)P.push({t:'c',x:Math.random()*W,y:-20-Math.random()*H*.5,w:6+Math.random()*6,h:3+Math.random()*4,vy:2+Math.random()*3,vx:-1+Math.random()*2,a:Math.random()*6.28,va:-.2+Math.random()*.4,c:GOLD[i%GOLD.length]})};
+ window.__fxBurst=function(x,y){var c=GOLD[Math.floor(Math.random()*4)];for(var i=0;i<70;i++){var a=Math.random()*6.28,s=1+Math.random()*4.5;P.push({t:'k',x:x,y:y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:1,c:c})}};
+ var loop=function(t){ctx.clearRect(0,0,W,H);var sn=0;
+  for(var i=P.length-1;i>=0;i--){var p=P[i];
+   if(p.t==='s'){sn++;p.ph+=.02;p.y+=p.vy;p.x+=Math.sin(p.ph)*.4;if(p.y>H+10){P.splice(i,1);continue}ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.28);ctx.fill()}
+   else if(p.t==='c'){p.y+=p.vy;p.x+=p.vx+Math.sin(p.a)*.6;p.a+=p.va;if(p.y>H+20){P.splice(i,1);continue}ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.a);ctx.fillStyle=p.c;ctx.fillRect(-p.w/2,-p.h/2,p.w,p.h*Math.abs(Math.cos(p.a*2)));ctx.restore()}
+   else{p.vy+=.05;p.vx*=.985;p.x+=p.vx;p.y+=p.vy;p.l-=.013;if(p.l<=0){P.splice(i,1);continue}ctx.globalAlpha=p.l;ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(p.x,p.y,2,0,6.28);ctx.fill();ctx.globalAlpha=1}}
+  if(sn<nf&&Math.random()<.3)P.push(flake(false));
+  if(fw&&t-last>650){last=t;window.__fxBurst(W*(.15+Math.random()*.7),H*(.12+Math.random()*.35))}
+  if(Date.now()>=END&&!/[?&]fx=/.test(q)){cv.remove();return}
+  requestAnimationFrame(loop)};requestAnimationFrame(loop);
+}
+var seen=false;try{seen=sessionStorage.getItem('avd_fx')==='1'}catch(e){}
+if(/[?&]fx=/.test(q))seen=false;
+if(seen){counters();return}
+function w(list,d0){return list.map(function(x,i){return '<span style="animation-delay:'+(d0+i*.09).toFixed(2)+'s">'+x+'</span>'}).join(' ')}
+var s=document.createElement('div');s.id='fx-s';s.setAttribute('role','dialog');s.setAttribute('aria-modal','true');s.setAttribute('aria-label',ny?'Bonne année 2027':'Belles fêtes de fin d’année');
+var items=['Le devis gratuit reste ouvert pendant les fêtes','La maquette est offerte avant tout paiement','Votre site prêt pour bien démarrer l’année'];
+s.innerHTML='<button class="fx-x" type="button" aria-label="Fermer">×</button><div class="fx-w">'+
+ '<div class="fx-k">Atelier Vitrine Dijon · '+(ny?'Nouvel an':'Fin d’année')+'</div>'+
+ '<h2 class="fx-t">'+(ny?w(['Bonne','année','<em>2027</em>','!'],.1):w(['Belles','fêtes','de','<em>fin</em>','<em>d’année</em>'],.1))+'</h2>'+
+ (ny?'':'<p class="fx-y">Cap sur <span class="fx-yr"><i><b>2026</b><b>2027</b></i></span></p>')+
+ '<p class="fx-p">'+(ny?'Toute l’équipe vous souhaite une excellente année, pleine de réussite pour votre activité.':'Toute l’équipe vous souhaite de belles fêtes. Votre projet de site peut démarrer dès maintenant.')+'</p>'+
+ '<ul class="fx-l">'+items.map(function(t,i){return '<li style="animation-delay:'+(1+i*.15).toFixed(2)+'s"><b>0'+(i+1)+'</b>'+t+'</li>'}).join('')+'</ul>'+
+ '<button class="fx-b" type="button">Entrer sur le site <span aria-hidden="true">→</span></button></div><div class="fx-bar"></div>';
+document.body.appendChild(s);html.classList.add('fx-open');if(cv)cv.classList.add('top');
+var yr=s.querySelector('.fx-yr');if(yr)setTimeout(function(){yr.classList.add('go')},rm?0:1600);
+if(window.__fxConf){window.__fxConf(W<700?70:140);if(ny)fw=true}
+var btn=s.querySelector('.fx-b');try{btn.focus({preventScroll:true})}catch(e){}
+var done=false,auto=setTimeout(close,9000);
+function close(){if(done)return;done=true;clearTimeout(auto);fw=null;s.classList.add('out');html.classList.remove('fx-open');try{sessionStorage.setItem('avd_fx','1')}catch(e){}
+ setTimeout(function(){s.remove();if(cv)cv.classList.remove('top');counters()},500);document.removeEventListener('keydown',esc)}
+function esc(e){if(e.key==='Escape')close()}
+btn.addEventListener('click',close);s.querySelector('.fx-x').addEventListener('click',close);document.addEventListener('keydown',esc);
+})();
 </script>
 </body>
 </html>
