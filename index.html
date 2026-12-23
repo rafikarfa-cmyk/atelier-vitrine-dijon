@@ -58,7 +58,7 @@ nav a:hover{opacity:1;text-decoration:underline}
 <header>
   <div class="wrap">
     <a class="logo" href="#top"><svg viewBox="0 0 120 120" width="36" height="36" aria-hidden="true" focusable="false"><rect width="120" height="120" rx="28" fill="#6b1235"/><g fill="#e8b923"><circle cx="28" cy="42" r="8"/><circle cx="60" cy="42" r="8"/><circle cx="92" cy="42" r="8"/><rect x="20" y="26" width="16" height="16"/><rect x="52" y="26" width="16" height="16"/><rect x="84" y="26" width="16" height="16"/></g><g fill="#f2d36b"><circle cx="44" cy="42" r="8"/><circle cx="76" cy="42" r="8"/><rect x="36" y="26" width="16" height="16"/><rect x="68" y="26" width="16" height="16"/></g><rect x="27" y="57" width="66" height="38" rx="4" fill="none" stroke="#fff" stroke-width="5"/><g fill="#fff"><circle cx="35" cy="65" r="2.4"/><circle cx="42" cy="65" r="2.4"/><circle cx="49" cy="65" r="2.4"/></g><path d="M36 80h34M36 88h22" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M16 103h88" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>Atelier Vitrine Dijon</a>
-    <nav><a href="#offres">Offres</a><a href="#metiers">Métiers</a><a href="#equipe">Qui sommes-nous</a><a href="#domaine">Nom de domaine</a><a href="#faq">Questions</a><a href="#reserver">Payer un devis</a><a href="#contact" data-mode="contact">Contact</a></nav>
+    <nav><a href="#offres">Offres</a><a href="#demarrer">Création d'entreprise</a><a href="#metiers">Métiers</a><a href="#equipe">Qui sommes-nous</a><a href="#domaine">Nom de domaine</a><a href="#faq">Questions</a><a href="#reserver">Payer un devis</a><a href="#contact" data-mode="contact">Contact</a></nav>
     <a class="btn" href="#contact">Devis gratuit</a>
   </div>
 </header>
@@ -326,6 +326,49 @@ nav a:hover{opacity:1;text-decoration:underline}
     </div>
   </div>
 </section>
+<section id="demarrer">
+  <div class="wrap">
+    <span class="dm-b">Nouveau</span>
+    <h2>Vous démarrez&nbsp;? On vous aide aussi à créer votre entreprise</h2>
+    <p class="lead">Pas encore de SIRET&nbsp;? On s'occupe des démarches avec vous, puis on crée votre site. Un seul interlocuteur pour bien démarrer.</p>
+    <div class="dm">
+      <div class="dm-c">
+        <h3>Création de micro-entreprise accompagnée</h3>
+        <ul>
+          <li>Un rendez-vous chez vous ou en visio pour faire le point</li>
+          <li>Votre dossier préparé et déposé pour vous sur le guichet unique officiel, avec votre mandat</li>
+          <li>Un suivi jusqu'à l'obtention de votre SIRET</li>
+          <li>Une fiche «&nbsp;premiers pas&nbsp;»&nbsp;: déclarations, factures, compte bancaire</li>
+        </ul>
+      </div>
+      <div class="dm-c dm-p">
+        <span class="dm-t">Le plus complet</span>
+        <h3>Pack «&nbsp;Je me lance&nbsp;»</h3>
+        <ul>
+          <li>La création de votre micro-entreprise, accompagnée</li>
+          <li>Votre site vitrine, prêt pour vos premiers clients</li>
+          <li>Votre fiche Google Maps pour être trouvé tout de suite</li>
+          <li>Un tarif réduit par rapport aux prestations séparées</li>
+        </ul>
+      </div>
+    </div>
+    <a class="btn" href="#contact" data-mode="contact" data-umami-event="clic-demarrer">Je veux être accompagné</a>
+    <p class="dm-n">Nous réalisons les démarches administratives en votre nom, sur mandat. Nous ne donnons pas de conseil juridique ou fiscal et ne rédigeons pas de statuts&nbsp;: pour le choix du statut ou la création d'une société, nous vous orientons vers un expert-comptable, la CCI ou la CMA.</p>
+  </div>
+</section>
+<style>
+#demarrer{background:var(--soft)}
+.dm-b{display:inline-block;padding:4px 12px;border-radius:20px;background:var(--mus);color:var(--wine);font:800 12px Outfit,sans-serif;letter-spacing:.5px;text-transform:uppercase;margin-bottom:10px}
+.dm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:28px 0 24px}
+.dm-c{position:relative;background:var(--card,#fff);border:1.5px solid rgba(107,18,53,.15);border-radius:20px;padding:26px 24px}
+.dm-p{border:2px solid var(--wine)}
+.dm-t{position:absolute;top:-12px;right:20px;background:var(--wine);color:#fff;font:700 12px Outfit,sans-serif;padding:4px 12px;border-radius:20px}
+.dm-c h3{font-size:21px;margin:0 0 12px}
+.dm-c ul{margin:0;padding-left:20px}
+.dm-c li{margin:6px 0}
+.dm-n{margin:18px 0 0;font-size:13px;color:var(--muted);max-width:760px}
+@media(max-width:760px){.dm{grid-template-columns:1fr}}
+</style>
 <style>
 .sumup{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:28px;padding:26px 28px;border-radius:20px;background:#fff8e6;border:1.5px solid var(--mus)}
 .sumup h3{margin:8px 0 6px;font-size:22px}
