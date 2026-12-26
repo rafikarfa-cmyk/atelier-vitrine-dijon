@@ -15,6 +15,9 @@
 html{scroll-behavior:smooth}
 body{font-family:Inter,system-ui,sans-serif;background:var(--second);color:var(--onsecond);line-height:1.55;transition:background .6s,color .6s}
 a{color:inherit;text-decoration:none}
+.demo{background:#FCE4DE;color:#4A1A10;text-align:center;padding:10px 16px;font-size:15px;line-height:1.4}
+.demo a{color:inherit;font-weight:600}
+body.rec .demo{display:none}
 .picker{position:sticky;top:0;z-index:20;background:#141414;color:#fff;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 16px;font-size:14px}
 .picker b{font-weight:600;opacity:.85}
 .picker button{display:flex;align-items:center;gap:8px;background:transparent;border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:6px 12px 6px 6px;font:inherit;cursor:pointer;transition:.2s}
@@ -65,6 +68,7 @@ body:not(.ready) *,body:not(.ready){transition:none!important}
 </style>
 </head>
 <body>
+<div class="demo">Exemple de démonstration : entreprises et contenus fictifs. <a href="index.html">← Retour à Atelier Vitrine Dijon</a></div>
 <div class="picker" role="group" aria-label="Choisir une ambiance">
  <b>Testez une ambiance :</b>
  <button data-t="artisan"><span class="sw"><i style="background:#1F2A44"></i><i style="background:#F4EEE2"></i><i style="background:#E8664F"></i></span>Artisan</button>
