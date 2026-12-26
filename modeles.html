@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html data-v="20261226c" lang="fr">
+<html data-v="20261226d" lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Choisissez l'ambiance de votre site · Atelier Vitrine Dijon</title>
-<meta name="description" content="Quatre ambiances de site vitrine à tester en un clic : artisan, nature, moderne ou beauté. Exemples fictifs, maquette offerte.">
+<meta name="description" content="Six ambiances de site vitrine à tester en un clic : artisan, nature, moderne, beauté, restaurant ou parfumerie. Exemples fictifs, maquette offerte.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -76,6 +76,8 @@ body:not(.ready) *,body:not(.ready){transition:none!important}
  <button data-t="nature"><span class="sw"><i style="background:#1F3A2B"></i><i style="background:#EDE4D3"></i><i style="background:#C9784A"></i></span>Nature</button>
  <button data-t="moderne"><span class="sw"><i style="background:#0B0B0C"></i><i style="background:#FFFFFF"></i><i style="background:#C6F432"></i></span>Moderne</button>
  <button data-t="beaute"><span class="sw"><i style="background:#4A2338"></i><i style="background:#F8EEF0"></i><i style="background:#E7A3B6"></i></span>Beauté</button>
+ <button data-t="restaurant"><span class="sw"><i style="background:#6B1E23"></i><i style="background:#F5EBDD"></i><i style="background:#E0B04B"></i></span>Restaurant</button>
+ <button data-t="parfum"><span class="sw"><i style="background:#2B2118"></i><i style="background:#F6F1EA"></i><i style="background:#C8A96A"></i></span>Parfumerie</button>
 </div>
 
 <header class="hero">
@@ -141,7 +143,9 @@ const T={
   h1:'Des ongles soignés, <em>jusqu\'au bout.</em>',lead:'Semi-permanent, pose gel, nail art : choisissez votre prestation et réservez votre créneau en ligne en quelques secondes.',
   cta:'Réserver',card:'Réserver un créneau',hw:'9 h 30 – 19 h',hs:'9 h – 17 h',h2:'Vos mains, <em>notre savoir-faire.</em>',band:'Envie d\'une nouvelle couleur ?',
   s:[['Semi-permanent','Une couleur brillante qui tient, retirée en douceur.'],['Pose gel et capsules','Allongement ou renfort, forme et longueur à votre goût.'],['Nail art','Décors, french, effets : on crée le style qui vous ressemble.']],
-  f:['Réservation en ligne','Sur rendez-vous','Cartes cadeaux']}
+  f:['Réservation en ligne','Sur rendez-vous','Cartes cadeaux']},
+restaurant:{"p":"https://images.unsplash.com/photo-1705917893168-e03c7da62577?w=900&h=560&fit=crop&q=72&auto=format","pa":"Chef dressant une assiette","c":["#6B1E23","#F5EBDD","#E0B04B","#fff","#6B1E23","rgba(255,255,255,.74)"],"ini":"BA","name":"Bistrot Ardoise","h1":"Une cuisine de saison, <em>faite maison.</em>","lead":"Produits du marché, carte courte qui change chaque semaine : réservez votre table en ligne en quelques secondes.","cta":"Réserver","card":"Réserver une table","hw":"12 h – 14 h, 19 h – 22 h","hs":"19 h – 23 h","h2":"Le goût du marché, <em>dans l'assiette.</em>","band":"Une table pour ce soir ?","s":[["La carte du moment","Entrées, plats et desserts de saison, mis à jour chaque semaine."],["Menu du midi","Une formule rapide et généreuse pour la pause déjeuner."],["Groupes et événements","Anniversaires, repas d'équipe : demandez votre devis en ligne."]],"f":["Réservation en ligne","Fait maison","Terrasse"]},
+parfum:{"p":"https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=900&h=560&fit=crop&q=72&auto=format","pa":"Flacons de parfum en verre","c":["#2B2118","#F6F1EA","#C8A96A","#fff","#2B2118","rgba(255,255,255,.74)"],"ini":"MA","name":"Maison Ambre","h1":"Le parfum <em>qui vous ressemble.</em>","lead":"Parfums de créateurs, coffrets et conseils personnalisés : passez en boutique ou réservez votre séance découverte.","cta":"Rendez-vous","card":"Réserver un conseil","hw":"10 h – 19 h","hs":"10 h – 19 h 30","h2":"Des senteurs choisies <em>avec soin.</em>","band":"Une idée de cadeau ?","s":[["Conseil personnalisé","On vous guide selon vos goûts, la saison et l'occasion."],["Parfums de créateurs","Des maisons rares, qu'on ne trouve pas partout."],["Coffrets et cartes cadeaux","Emballage offert, pour toutes les envies et tous les budgets."]],"f":["Échantillons offerts","Emballage cadeau","Retrait en boutique"]}
 };
 const $=id=>document.getElementById(id),R=document.documentElement.style;
 function apply(k){const t=T[k];['--main','--second','--accent','--onmain','--onsecond','--muted'].forEach((v,i)=>R.setProperty(v,t.c[i]));
