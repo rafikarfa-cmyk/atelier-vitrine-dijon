@@ -36,6 +36,7 @@ h1 em{font-style:italic;color:var(--accent);transition:color .6s}
 .lead{font-size:18px;color:var(--muted);max-width:30em;margin-bottom:30px}
 .ctas{display:flex;gap:12px;flex-wrap:wrap}
 .card{background:var(--second);color:var(--onsecond);border-radius:22px;padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.25);transition:.6s}
+.card .ph{width:100%;height:190px;object-fit:cover;border-radius:16px;margin-bottom:18px;display:block;background:rgba(0,0,0,.08)}
 .card h3{font-family:Gelasio,serif;font-size:22px;margin-bottom:14px}
 .row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.08);font-size:15px}
 .row:last-of-type{border:0}
@@ -86,6 +87,7 @@ body:not(.ready) *,body:not(.ready){transition:none!important}
    <div class="ctas"><a class="btn btn-acc" href="#contact">📞 Appeler maintenant</a><a class="btn btn-ghost" href="#services">Voir les services</a></div>
   </div>
   <aside class="card" id="infos">
+   <img id="photo" class="ph" src="https://images.unsplash.com/photo-1650551182991-b07558247564?w=900&h=560&fit=crop&q=72&auto=format" alt="Installation de plomberie" loading="eager">
    <h3 id="cardtitle">Infos pratiques</h3>
    <div class="row"><span>Lundi – vendredi</span><b id="hw">8 h – 19 h</b></div>
    <div class="row"><span>Samedi</span><b id="hs">9 h – 12 h</b></div>
@@ -110,27 +112,27 @@ body:not(.ready) *,body:not(.ready){transition:none!important}
  </div>
 </section>
 
-<footer>Site de démonstration : entreprise et coordonnées inventées.<br>Réalisé par <a href="https://atelier-vitrine-dijon.fr">Atelier Vitrine Dijon</a> · maquette offerte pour votre métier.</footer>
+<footer>Site de démonstration : entreprise et coordonnées inventées, photos d'illustration Unsplash.<br>Réalisé par <a href="https://atelier-vitrine-dijon.fr">Atelier Vitrine Dijon</a> · maquette offerte pour votre métier.</footer>
 <a class="callbar" href="#">📞 Appeler</a>
 
 <script>
 const T={
- artisan:{c:['#1F2A44','#F4EEE2','#E8664F','#fff','#1F2A44','rgba(255,255,255,.72)'],ini:'PM',name:'Plomberie Martin',
+ artisan:{p:'https://images.unsplash.com/photo-1650551182991-b07558247564?w=900&h=560&fit=crop&q=72&auto=format',pa:'Installation de plomberie et de chauffage',c:['#1F2A44','#F4EEE2','#E8664F','#fff','#1F2A44','rgba(255,255,255,.72)'],ini:'PM',name:'Plomberie Martin',
   h1:'Votre plombier, <em>là quand il faut.</em>',lead:'Dépannage, salle de bain, chauffe-eau : une intervention propre, un prix annoncé avant de commencer.',
   cta:'Devis gratuit',card:'Prendre rendez-vous',hw:'8 h – 19 h',hs:'9 h – 12 h',h2:"Ce qu'on fait, <em>et bien.</em>",band:'Une fuite, un projet ?',
   s:[['Dépannage','Fuite, robinet, WC bouché : on intervient vite et on vous dit le prix avant.'],['Salle de bain','Douche à l\'italienne, meuble vasque, remplacement complet.'],['Chauffe-eau','Pose, entretien et remplacement, toutes marques.']],
   f:['Devis gratuit','Prix annoncé avant travaux','Interventions en Côte-d\'Or']},
- nature:{c:['#1F3A2B','#EDE4D3','#C9784A','#fff','#1F3A2B','rgba(255,255,255,.74)'],ini:'AF',name:'Atelier Fleuri',
+ nature:{p:'https://images.unsplash.com/photo-1523693916903-027d144a2b7d?w=900&h=560&fit=crop&q=72&auto=format',pa:'Bouquet de roses roses et blanches',c:['#1F3A2B','#EDE4D3','#C9784A','#fff','#1F3A2B','rgba(255,255,255,.74)'],ini:'AF',name:'Atelier Fleuri',
   h1:'Des fleurs qui <em>racontent</em> quelque chose.',lead:'Bouquets de saison, mariages, deuil, abonnements : composés à la main avec des fleurs choisies le matin même.',
   cta:'Commander',card:'Commander un bouquet',hw:'9 h – 19 h',hs:'9 h – 18 h',h2:'Pour chaque <em>occasion.</em>',band:'Un bouquet à offrir ?',
   s:[['Bouquets du jour','Composés le matin avec les fleurs de saison.'],['Mariages & événements','Arche, centres de table, bouquet de mariée : on en parle ensemble.'],['Abonnement','Un bouquet frais livré chaque semaine ou chaque mois.']],
   f:['Fleurs de saison','Retrait en boutique','Livraison locale']},
- moderne:{c:['#0B0B0C','#FFFFFF','#C6F432','#fff','#0B0B0C','rgba(255,255,255,.7)'],ini:'SL',name:'Studio Lames',
+ moderne:{p:'https://images.unsplash.com/photo-1705976062088-5433328c2dcd?w=900&h=560&fit=crop&q=72&auto=format',pa:'Coupe dégradée chez le barbier',c:['#0B0B0C','#FFFFFF','#C6F432','#fff','#0B0B0C','rgba(255,255,255,.7)'],ini:'SL',name:'Studio Lames',
   h1:'La coupe nette, <em>sans attendre.</em>',lead:'Coupe, dégradé, barbe : réservez votre créneau en ligne en 30 secondes, on s\'occupe du reste.',
   cta:'Réserver',card:'Réserver un créneau',hw:'10 h – 20 h',hs:'9 h – 18 h',h2:'Choisissez, <em>réservez.</em>',band:'Votre prochain créneau ?',
   s:[['Coupe & dégradé','Coupe sur mesure, dégradé à blanc, finitions au rasoir.'],['Barbe','Taille, contours et soin à la serviette chaude.'],['Forfait complet','Coupe + barbe, pour repartir impeccable.']],
   f:['Réservation en ligne','Avec ou sans rendez-vous','Paiement par carte']},
- beaute:{c:['#4A2338','#F8EEF0','#E7A3B6','#fff','#4A2338','rgba(255,255,255,.74)'],ini:'SN',name:'Studio Nacre',
+ beaute:{p:'https://images.unsplash.com/photo-1511803574983-43bf1f387ece?w=900&h=560&fit=crop&q=72&auto=format',pa:'Pose de vernis rouge sur les ongles',c:['#4A2338','#F8EEF0','#E7A3B6','#fff','#4A2338','rgba(255,255,255,.74)'],ini:'SN',name:'Studio Nacre',
   h1:'Des ongles soignés, <em>jusqu\'au bout.</em>',lead:'Semi-permanent, pose gel, nail art : choisissez votre prestation et réservez votre créneau en ligne en quelques secondes.',
   cta:'Réserver',card:'Réserver un créneau',hw:'9 h 30 – 19 h',hs:'9 h – 17 h',h2:'Vos mains, <em>notre savoir-faire.</em>',band:'Envie d\'une nouvelle couleur ?',
   s:[['Semi-permanent','Une couleur brillante qui tient, retirée en douceur.'],['Pose gel et capsules','Allongement ou renfort, forme et longueur à votre goût.'],['Nail art','Décors, french, effets : on crée le style qui vous ressemble.']],
@@ -138,7 +140,7 @@ const T={
 };
 const $=id=>document.getElementById(id),R=document.documentElement.style;
 function apply(k){const t=T[k];['--main','--second','--accent','--onmain','--onsecond','--muted'].forEach((v,i)=>R.setProperty(v,t.c[i]));
- $('ini').textContent=t.ini;$('name').textContent=t.name;$('h1').innerHTML=t.h1;$('lead').textContent=t.lead;$('navcta').textContent=t.cta;$('cardcta').textContent=t.card;
+ $('photo').src=t.p;$('photo').alt=t.pa;$('ini').textContent=t.ini;$('name').textContent=t.name;$('h1').innerHTML=t.h1;$('lead').textContent=t.lead;$('navcta').textContent=t.cta;$('cardcta').textContent=t.card;
  $('hw').textContent=t.hw;$('hs').textContent=t.hs;$('h2').innerHTML=t.h2;$('bandtitle').textContent=t.band;
  $('svcs').innerHTML=t.s.map((s,i)=>`<div class="svc"><div class="n">0${i+1}</div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
  $('facts').innerHTML=t.f.map(f=>`<span>✓ ${f}</span>`).join('');
