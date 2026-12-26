@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Choisissez l'ambiance de votre site · Atelier Vitrine Dijon</title>
-<meta name="description" content="Trois ambiances de site vitrine à tester en un clic : artisan, nature ou moderne. Exemples fictifs, maquette offerte.">
+<meta name="description" content="Quatre ambiances de site vitrine à tester en un clic : artisan, nature, moderne ou beauté. Exemples fictifs, maquette offerte.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -69,6 +69,7 @@ body:not(.ready) *,body:not(.ready){transition:none!important}
  <button data-t="artisan"><span class="sw"><i style="background:#1F2A44"></i><i style="background:#F4EEE2"></i><i style="background:#E8664F"></i></span>Artisan</button>
  <button data-t="nature"><span class="sw"><i style="background:#1F3A2B"></i><i style="background:#EDE4D3"></i><i style="background:#C9784A"></i></span>Nature</button>
  <button data-t="moderne"><span class="sw"><i style="background:#0B0B0C"></i><i style="background:#FFFFFF"></i><i style="background:#C6F432"></i></span>Moderne</button>
+ <button data-t="beaute"><span class="sw"><i style="background:#4A2338"></i><i style="background:#F8EEF0"></i><i style="background:#E7A3B6"></i></span>Beauté</button>
 </div>
 
 <header class="hero">
@@ -128,7 +129,12 @@ const T={
   h1:'La coupe nette, <em>sans attendre.</em>',lead:'Coupe, dégradé, barbe : réservez votre créneau en ligne en 30 secondes, on s\'occupe du reste.',
   cta:'Réserver',card:'Réserver un créneau',hw:'10 h – 20 h',hs:'9 h – 18 h',h2:'Choisissez, <em>réservez.</em>',band:'Votre prochain créneau ?',
   s:[['Coupe & dégradé','Coupe sur mesure, dégradé à blanc, finitions au rasoir.'],['Barbe','Taille, contours et soin à la serviette chaude.'],['Forfait complet','Coupe + barbe, pour repartir impeccable.']],
-  f:['Réservation en ligne','Avec ou sans rendez-vous','Paiement par carte']}
+  f:['Réservation en ligne','Avec ou sans rendez-vous','Paiement par carte']},
+ beaute:{c:['#4A2338','#F8EEF0','#E7A3B6','#fff','#4A2338','rgba(255,255,255,.74)'],ini:'SN',name:'Studio Nacre',
+  h1:'Des ongles soignés, <em>jusqu\'au bout.</em>',lead:'Semi-permanent, pose gel, nail art : choisissez votre prestation et réservez votre créneau en ligne en quelques secondes.',
+  cta:'Réserver',card:'Réserver un créneau',hw:'9 h 30 – 19 h',hs:'9 h – 17 h',h2:'Vos mains, <em>notre savoir-faire.</em>',band:'Envie d\'une nouvelle couleur ?',
+  s:[['Semi-permanent','Une couleur brillante qui tient, retirée en douceur.'],['Pose gel et capsules','Allongement ou renfort, forme et longueur à votre goût.'],['Nail art','Décors, french, effets : on crée le style qui vous ressemble.']],
+  f:['Réservation en ligne','Sur rendez-vous','Cartes cadeaux']}
 };
 const $=id=>document.getElementById(id),R=document.documentElement.style;
 function apply(k){const t=T[k];['--main','--second','--accent','--onmain','--onsecond','--muted'].forEach((v,i)=>R.setProperty(v,t.c[i]));
